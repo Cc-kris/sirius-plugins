@@ -1,0 +1,496 @@
+{
+  "name": "SiriusAgent Official Plugins",
+  "owner": "cc-kris",
+  "plugins": [
+    {
+      "id": "cc-kris.sirius-minimal-icons",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Cc-kris/sirius-plugins.git",
+        "ref": "main",
+        "path": "plugins/minimal-icons"
+      },
+      "description": "极简黑白风格文件图标包，覆盖常见源码、C++、汇编与编译产物文件。",
+      "categories": [
+        "icons",
+        "official"
+      ]
+    },
+    {
+      "id": "cc-kris.sirius-multipass-recipes",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Cc-kris/sirius-plugins.git",
+        "ref": "main",
+        "path": "plugins/multipass-recipes"
+      },
+      "description": "开箱即用的 Multipass 虚拟机工作区生命周期模板（创建、挂起、恢复、销毁）。",
+      "categories": [
+        "vm-recipes",
+        "official"
+      ]
+    },
+    {
+      "id": "cc-kris.sirius-excalidraw",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Cc-kris/sirius-plugins.git",
+        "ref": "main",
+        "path": "plugins/excalidraw"
+      },
+      "description": "在 SiriusAgent 内直接查看并编辑 .excalidraw 手绘白板与流程图文件。",
+      "categories": [
+        "editors",
+        "official"
+      ]
+    },
+    {
+      "id": "cc-kris.sirius-spreadsheet",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Cc-kris/sirius-plugins.git",
+        "ref": "main",
+        "path": "plugins/spreadsheet"
+      },
+      "description": "在 SiriusAgent 内直接浏览和查看 CSV、TSV 与 Excel 电子表格数据。",
+      "categories": [
+        "editors",
+        "official"
+      ]
+    },
+    {
+      "id": "cc-kris.sirius-gleam",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Cc-kris/sirius-plugins.git",
+        "ref": "main",
+        "path": "plugins/gleam"
+      },
+      "description": "为 Gleam 语言提供语法高亮与基础语言支持。",
+      "categories": [
+        "syntax",
+        "official"
+      ]
+    },
+    {
+      "id": "cc-kris.sirius-prisma",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Cc-kris/sirius-plugins.git",
+        "ref": "main",
+        "path": "plugins/prisma"
+      },
+      "description": "为 Prisma Schema 提供语法高亮与文件识别支持。",
+      "categories": [
+        "syntax",
+        "official"
+      ]
+    },
+    {
+      "id": "cc-kris.sirius-matlab",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Cc-kris/sirius-plugins.git",
+        "ref": "main",
+        "path": "plugins/matlab"
+      },
+      "description": "为 MATLAB 脚本文件提供语法高亮支持。",
+      "categories": [
+        "syntax",
+        "official"
+      ]
+    },
+    {
+      "id": "cc-kris.sirius-ocaml",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Cc-kris/sirius-plugins.git",
+        "ref": "main",
+        "path": "plugins/ocaml"
+      },
+      "description": "为 OCaml 源码提供语法高亮支持。",
+      "categories": [
+        "syntax",
+        "official"
+      ]
+    },
+    {
+      "id": "cc-kris.sirius-julia",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Cc-kris/sirius-plugins.git",
+        "ref": "main",
+        "path": "plugins/julia"
+      },
+      "description": "为 Julia 语言提供语法高亮支持。",
+      "categories": [
+        "syntax",
+        "official"
+      ]
+    },
+    {
+      "id": "cc-kris.sirius-haskell",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Cc-kris/sirius-plugins.git",
+        "ref": "main",
+        "path": "plugins/haskell"
+      },
+      "description": "为 Haskell 语言提供语法高亮支持。",
+      "categories": [
+        "syntax",
+        "official"
+      ]
+    },
+    {
+      "id": "cc-kris.sirius-erlang",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Cc-kris/sirius-plugins.git",
+        "ref": "main",
+        "path": "plugins/erlang"
+      },
+      "description": "为 Erlang 语言提供语法高亮支持。",
+      "categories": [
+        "syntax",
+        "official"
+      ]
+    },
+    {
+      "id": "cc-kris.sirius-jsp",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Cc-kris/sirius-plugins.git",
+        "ref": "main",
+        "path": "plugins/jsp"
+      },
+      "description": "为 JSP 模板文件提供语法高亮支持。",
+      "categories": [
+        "syntax",
+        "official"
+      ]
+    },
+    {
+      "id": "cc-kris.sirius-nix",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Cc-kris/sirius-plugins.git",
+        "ref": "main",
+        "path": "plugins/nix"
+      },
+      "description": "为 Nix 配置与 Flake 文件提供语法高亮与语言支持。",
+      "categories": [
+        "languages",
+        "official"
+      ]
+    },
+    {
+      "id": "cc-kris.sirius-godot",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Cc-kris/sirius-plugins.git",
+        "ref": "main",
+        "path": "plugins/godot"
+      },
+      "description": "为 Godot GDScript、场景与资源文件提供语法高亮与语言支持。",
+      "categories": [
+        "languages",
+        "official"
+      ]
+    },
+    {
+      "id": "cc-kris.sirius-latex",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Cc-kris/sirius-plugins.git",
+        "ref": "main",
+        "path": "plugins/latex"
+      },
+      "description": "为 LaTeX 文档提供语法高亮与语言支持。",
+      "categories": [
+        "languages",
+        "official"
+      ]
+    },
+    {
+      "id": "cc-kris.sirius-vhdl",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Cc-kris/sirius-plugins.git",
+        "ref": "main",
+        "path": "plugins/vhdl"
+      },
+      "description": "为 VHDL 硬件描述语言提供语法高亮与语言支持。",
+      "categories": [
+        "languages",
+        "official"
+      ]
+    },
+    {
+      "id": "cc-kris.sirius-vcl",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Cc-kris/sirius-plugins.git",
+        "ref": "main",
+        "path": "plugins/vcl"
+      },
+      "description": "为 Varnish VCL 配置提供语法高亮与语言支持。",
+      "categories": [
+        "languages",
+        "official"
+      ]
+    },
+    {
+      "id": "cc-kris.sirius-qml",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Cc-kris/sirius-plugins.git",
+        "ref": "main",
+        "path": "plugins/qml"
+      },
+      "description": "为 Qt QML 界面文件提供语法高亮与语言支持。",
+      "categories": [
+        "languages",
+        "official"
+      ]
+    },
+    {
+      "id": "cc-kris.sirius-taxi",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Cc-kris/sirius-plugins.git",
+        "ref": "main",
+        "path": "plugins/taxi"
+      },
+      "description": "为 Taxi 数据模型语言提供语法高亮与语言支持。",
+      "categories": [
+        "languages",
+        "official"
+      ]
+    },
+    {
+      "id": "cc-kris.sirius-http",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Cc-kris/sirius-plugins.git",
+        "ref": "main",
+        "path": "plugins/http"
+      },
+      "description": "为 .http 接口请求文件提供语法高亮与语言支持。",
+      "categories": [
+        "languages",
+        "official"
+      ]
+    },
+    {
+      "id": "cc-kris.sirius-systemd",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Cc-kris/sirius-plugins.git",
+        "ref": "main",
+        "path": "plugins/systemd"
+      },
+      "description": "为 systemd 服务单元文件提供语法高亮与语言支持。",
+      "categories": [
+        "languages",
+        "official"
+      ]
+    },
+    {
+      "id": "cc-kris.sirius-docx",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Cc-kris/sirius-plugins.git",
+        "ref": "main",
+        "path": "plugins/docx"
+      },
+      "description": "在 SiriusAgent 内直接预览 Word (.docx) 文档内容。",
+      "categories": [
+        "editors",
+        "official"
+      ]
+    },
+    {
+      "id": "cc-kris.sirius-image-markup",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Cc-kris/sirius-plugins.git",
+        "ref": "main",
+        "path": "plugins/image-markup"
+      },
+      "description": "在 SiriusAgent 内直接对图片进行圈选、箭头与文字批注。",
+      "categories": [
+        "editors",
+        "official"
+      ]
+    },
+    {
+      "id": "cc-kris.sirius-runner",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Cc-kris/sirius-plugins.git",
+        "ref": "main",
+        "path": "plugins/orca-runner"
+      },
+      "description": "一款运行在 SiriusAgent 侧边栏的离线无尽跑酷小游戏。",
+      "categories": [
+        "games",
+        "official"
+      ]
+    },
+    {
+      "id": "cc-kris.sirius-material-icons",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Cc-kris/sirius-plugins.git",
+        "ref": "main",
+        "path": "plugins/material-icons"
+      },
+      "description": "Material 风格文件与目录图标集，让文件树层次更清晰。",
+      "categories": [
+        "icons",
+        "official"
+      ]
+    },
+    {
+      "id": "cc-kris.sirius-sqlite-browser",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Cc-kris/sirius-plugins.git",
+        "ref": "main",
+        "path": "plugins/sqlite-browser"
+      },
+      "description": "在 SiriusAgent 内直接查看 SQLite 数据库表结构与数据记录。",
+      "categories": [
+        "editors",
+        "official"
+      ]
+    },
+    {
+      "id": "cc-kris.sirius-odin",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Cc-kris/sirius-plugins.git",
+        "ref": "main",
+        "path": "plugins/odin"
+      },
+      "description": "为 Odin 语言提供语法高亮支持。",
+      "categories": [
+        "syntax",
+        "official"
+      ]
+    },
+    {
+      "id": "cc-kris.sirius-jinja",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Cc-kris/sirius-plugins.git",
+        "ref": "main",
+        "path": "plugins/jinja"
+      },
+      "description": "为 Jinja2 模板文件提供语法高亮支持。",
+      "categories": [
+        "syntax",
+        "official"
+      ]
+    },
+    {
+      "id": "cc-kris.sirius-arkts",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Cc-kris/sirius-plugins.git",
+        "ref": "main",
+        "path": "plugins/arkts"
+      },
+      "description": "为鸿蒙 ArkTS 源码提供语法高亮支持。",
+      "categories": [
+        "syntax",
+        "official"
+      ]
+    },
+    {
+      "id": "cc-kris.sirius-vietnamese",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Cc-kris/sirius-plugins.git",
+        "ref": "main",
+        "path": "plugins/vietnamese"
+      },
+      "description": "SiriusAgent 越南语界面语言包。",
+      "categories": [
+        "interface-language",
+        "official"
+      ]
+    },
+    {
+      "id": "cc-kris.italian",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Cc-kris/sirius-plugins.git",
+        "ref": "main",
+        "path": "plugins/italian"
+      },
+      "description": "SiriusAgent 意大利语界面语言包。",
+      "categories": [
+        "interface-language",
+        "official"
+      ]
+    },
+    {
+      "id": "cc-kris.ukrainian",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Cc-kris/sirius-plugins.git",
+        "ref": "main",
+        "path": "plugins/ukrainian"
+      },
+      "description": "SiriusAgent 乌克兰语界面语言包。",
+      "categories": [
+        "interface-language",
+        "official"
+      ]
+    },
+    {
+      "id": "cc-kris.polish",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Cc-kris/sirius-plugins.git",
+        "ref": "main",
+        "path": "plugins/polish"
+      },
+      "description": "SiriusAgent 波兰语界面语言包。",
+      "categories": [
+        "interface-language",
+        "official"
+      ]
+    },
+    {
+      "id": "cc-kris.thai",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Cc-kris/sirius-plugins.git",
+        "ref": "main",
+        "path": "plugins/thai"
+      },
+      "description": "SiriusAgent 泰语界面语言包。",
+      "categories": [
+        "interface-language",
+        "official"
+      ]
+    },
+    {
+      "id": "cc-kris.indonesian",
+      "source": {
+        "kind": "git",
+        "url": "https://github.com/Cc-kris/sirius-plugins.git",
+        "ref": "main",
+        "path": "plugins/indonesian"
+      },
+      "description": "SiriusAgent 印度尼西亚语界面语言包。",
+      "categories": [
+        "interface-language",
+        "official"
+      ]
+    }
+  ]
+}
