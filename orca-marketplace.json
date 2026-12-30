@@ -14,6 +14,42 @@
       "categories": [
         "icons",
         "official"
+      ],
+      "releases": [
+        {
+          "version": "2.1.0",
+          "commit": "61c08b3257d70a19e953bd5fd67ffe9e6f8ed0b9",
+          "contentHash": "d54e907d8b6fb170bf687841b6b2c212398ab572ddfd69a03d59d2b932681451",
+          "execution": "data",
+          "minimumOrca": "1.4.245",
+          "name": "SiriusAgent Minimal Icons",
+          "contributes": [
+            {
+              "kind": "iconThemes",
+              "name": "Minimal"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Cc-kris/sirius-plugins",
+          "images": {
+            "cover": {
+              "path": "plugins/minimal-icons/images/cover.png",
+              "alt": "The Minimal icons in the file explorer and eight of the icons the theme provides",
+              "sha256": "60565d006e8dd868eae755fa131195ec62cab829135ad0d8c866b3ec61f1b311",
+              "width": 1600,
+              "height": 1000
+            },
+            "screenshots": [
+              {
+                "path": "plugins/minimal-icons/images/explorer.png",
+                "alt": "Minimal icons in the explorer and editor tabs",
+                "sha256": "a485fd14f4e0950e90a5ac31faf9793442723553679fc7acccc78d78f66d2fcf",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          }
+        }
       ]
     },
     {
@@ -28,6 +64,42 @@
       "categories": [
         "vm-recipes",
         "official"
+      ],
+      "releases": [
+        {
+          "version": "2.0.1",
+          "commit": "61c08b3257d70a19e953bd5fd67ffe9e6f8ed0b9",
+          "contentHash": "df393bb95f54a1ce7098c6a030ed95fa174b63f7e3b69db3fe6150f5a0a4c8dd",
+          "execution": "declarative",
+          "minimumOrca": "1.4.245",
+          "name": "Multipass VM Recipes",
+          "contributes": [
+            {
+              "kind": "vmRecipes",
+              "name": "recipes/ubuntu-lts.json"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Cc-kris/sirius-plugins",
+          "images": {
+            "cover": {
+              "path": "plugins/multipass-recipes/images/cover.png",
+              "alt": "The Multipass Ubuntu LTS recipe with its create, suspend, resume and destroy commands",
+              "sha256": "9490fccc49dba758e9e0fc190922919601c67688da8265cf9f5384dce5680cd1",
+              "width": 1600,
+              "height": 1000
+            },
+            "screenshots": [
+              {
+                "path": "plugins/multipass-recipes/images/session.png",
+                "alt": "A terminal on a Multipass machine created by the recipe",
+                "sha256": "055488d690f6626493a2adb9deef8a0a687671300f43d4be4ffdbdb7f10edacf",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          }
+        }
       ]
     },
     {
@@ -42,6 +114,70 @@
       "categories": [
         "editors",
         "official"
+      ],
+      "releases": [
+        {
+          "version": "2.7.0",
+          "commit": "61c08b3257d70a19e953bd5fd67ffe9e6f8ed0b9",
+          "contentHash": "dcd569ad2480adb5682387ba504d5f652d16c63aebb4574849ed534efcd32575",
+          "execution": "sandboxed-ui",
+          "minimumOrca": "1.4.248",
+          "name": "Excalidraw",
+          "contributes": [
+            {
+              "kind": "customEditors",
+              "name": "Excalidraw",
+              "detail": ".excalidraw, .excalidraw.json"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Excalidraw",
+              "detail": ".excalidraw.md"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Excalidraw",
+              "detail": ".excalidraw.svg"
+            },
+            {
+              "kind": "customEditors",
+              "name": "Excalidraw",
+              "detail": ".excalidraw.png"
+            },
+            {
+              "kind": "newFiles",
+              "name": "New Excalidraw drawing",
+              "detail": ".excalidraw"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Cc-kris/sirius-plugins",
+          "images": {
+            "cover": {
+              "path": "plugins/excalidraw/images/cover.png",
+              "alt": "A hand-drawn architecture sketch of a web app, API gateway, services and database open in the Excalidraw editor",
+              "sha256": "85cc3391dbb7569b271d8367da9232b9806e0ea0bf183112e34fb304260f327d",
+              "width": 1600,
+              "height": 1000
+            },
+            "screenshots": [
+              {
+                "path": "plugins/excalidraw/images/editing.png",
+                "alt": "A box in the sketch selected, with Excalidraw's stroke, fill and font options beside it",
+                "sha256": "cf14ff5105a08d396765816de52be2eba5a0076af20e72f667a29ffcc2521152",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "plugins/excalidraw/images/dark.png",
+                "alt": "The same sketch in Excalidraw's dark theme",
+                "sha256": "5db71c99c28336bf8b942de84a8327bf81d23b33d4eff7788c6efed0ebc463c9",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          }
+        }
       ]
     },
     {
@@ -56,6 +192,57 @@
       "categories": [
         "editors",
         "official"
+      ],
+      "releases": [
+        {
+          "version": "2.0.3",
+          "commit": "61c08b3257d70a19e953bd5fd67ffe9e6f8ed0b9",
+          "contentHash": "207ebf7ea45c63cc0d9b614d278a67e7c27f6137f41d8dfeb9f726da92834786",
+          "execution": "sandboxed-ui",
+          "minimumOrca": "1.4.248",
+          "name": "Spreadsheet",
+          "contributes": [
+            {
+              "kind": "customEditors",
+              "name": "Spreadsheet",
+              "detail": ".xlsx, .xlsm, .xlsb, .xls, .ods"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Cc-kris/sirius-plugins",
+          "images": {
+            "cover": {
+              "path": "plugins/spreadsheet/images/editing-cover.png",
+              "alt": "A quarterly summary workbook being edited: East's revenue changed and the totals recalculated, and a formula typed into a new Target column",
+              "sha256": "9b9d7be4eed1fd0c1a7e743fb718d6227661ee4dd1b7813a720c512fcc342f6a",
+              "width": 1600,
+              "height": 1000
+            },
+            "screenshots": [
+              {
+                "path": "plugins/spreadsheet/images/editing.png",
+                "alt": "Two rows selected with the cell menu open: insert rows above or below, delete rows, insert or delete columns, clear contents",
+                "sha256": "4bf69a3d594d6545d51a27cf895fbd433cecf96decd1d056d7d09f403746062a",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "plugins/spreadsheet/images/large-sheet.png",
+                "alt": "A 50,000-row data sheet with a block of cells selected and its count, sum and average in the status bar",
+                "sha256": "138c43ecd911f630b89d5290f9fb28fcefd33068bc38dcc8e8a351eef28887bd",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "plugins/spreadsheet/images/editing-dark.png",
+                "alt": "The summary workbook in SiriusAgent's dark theme after an edit, with the changed revenue, recalculated totals and a #DIV/0! error in red",
+                "sha256": "b7fdb8e3e2604e015b9a6e5af00d3d7b69d8eea810ad76ba6f7bbe8482b00b39",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          }
+        }
       ]
     },
     {
@@ -70,6 +257,46 @@
       "categories": [
         "syntax",
         "official"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "61c08b3257d70a19e953bd5fd67ffe9e6f8ed0b9",
+          "contentHash": "ad2462445b502ecb9d86c0ad45ee6d9ec3aa5b6ac73fbf6975827e9e195ef347",
+          "execution": "data",
+          "minimumOrca": "1.4.245",
+          "name": "Gleam Language",
+          "contributes": [
+            {
+              "kind": "syntaxes",
+              "name": "Gleam",
+              "detail": ".gleam"
+            }
+          ],
+          "types": [
+            "syntax"
+          ],
+          "license": "MIT AND Apache-2.0",
+          "repository": "https://github.com/Cc-kris/sirius-plugins",
+          "images": {
+            "cover": {
+              "path": "plugins/gleam/images/cover.png",
+              "alt": "A Gleam router module with highlighted keywords, types and strings next to the Gleam star",
+              "sha256": "5406f139714066f3161c60a0ae6d8beffb4bc8d9311d969b9f9cbd9ba21a0ba5",
+              "width": 1600,
+              "height": 1000
+            },
+            "screenshots": [
+              {
+                "path": "plugins/gleam/images/editor.png",
+                "alt": "A highlighted Gleam module in the editor with gleam test output in the terminal below",
+                "sha256": "1c2f298f70e0b74886ee09f1a131ddc52fffc08799687d6d20ff1cb08ea4e3f6",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          }
+        }
       ]
     },
     {
@@ -84,6 +311,46 @@
       "categories": [
         "syntax",
         "official"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "61c08b3257d70a19e953bd5fd67ffe9e6f8ed0b9",
+          "contentHash": "6f1142fc859616231ed8ee813bcb53a84d4dc8de073f84082b30d5bdd035b989",
+          "execution": "data",
+          "minimumOrca": "1.4.245",
+          "name": "Prisma Syntax",
+          "contributes": [
+            {
+              "kind": "syntaxes",
+              "name": "Prisma",
+              "detail": ".prisma"
+            }
+          ],
+          "types": [
+            "syntax"
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Cc-kris/sirius-plugins",
+          "images": {
+            "cover": {
+              "path": "plugins/prisma/images/cover.png",
+              "alt": "A Prisma model and enum with highlighted keywords, scalar types, attributes and functions",
+              "sha256": "c0c29963ab192ce02809731affec4768cc641eef8d3b0ccf97aa3f86b0f63529",
+              "width": 1600,
+              "height": 1000
+            },
+            "screenshots": [
+              {
+                "path": "plugins/prisma/images/editor.png",
+                "alt": "A Prisma schema with generator, datasource and model blocks highlighted in the editor",
+                "sha256": "eb88face5c23510871dc8861870bc628540978aaf3d83b0fcd88d39058e6b469",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          }
+        }
       ]
     },
     {
@@ -98,6 +365,34 @@
       "categories": [
         "syntax",
         "official"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "61c08b3257d70a19e953bd5fd67ffe9e6f8ed0b9",
+          "contentHash": "7fe01d49f130c70447f170b6d7dd919361e9dd1c4dbdcd4ec8d8bc1ccf63f23e",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "MATLAB Syntax",
+          "contributes": [
+            {
+              "kind": "syntaxes",
+              "name": "MATLAB",
+              "detail": ".m"
+            }
+          ],
+          "license": "MIT AND BSD-2-Clause",
+          "repository": "https://github.com/Cc-kris/sirius-plugins",
+          "images": {
+            "cover": {
+              "path": "plugins/matlab/images/cover.png",
+              "alt": "A MATLAB function with an arguments block, loops, comments and a format string highlighted",
+              "sha256": "57ca0b906449b569e8bbd7d46de8819b39f28ee453cf6449ea8cc73ff8976c30",
+              "width": 1600,
+              "height": 1000
+            }
+          }
+        }
       ]
     },
     {
@@ -112,6 +407,48 @@
       "categories": [
         "syntax",
         "official"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "61c08b3257d70a19e953bd5fd67ffe9e6f8ed0b9",
+          "contentHash": "88d2d2d10fbc2157f42fc779ab0ed56b49f9a18f04d1171dd87421d355bc54eb",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "OCaml Syntax",
+          "contributes": [
+            {
+              "kind": "syntaxes",
+              "name": "OCaml",
+              "detail": ".ml"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "OCaml Interface",
+              "detail": ".mli"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "MLX",
+              "detail": ".mlx"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "ocamldoc grammar dependency"
+            }
+          ],
+          "license": "MIT AND ISC",
+          "repository": "https://github.com/Cc-kris/sirius-plugins",
+          "images": {
+            "cover": {
+              "path": "plugins/ocaml/images/cover.png",
+              "alt": "An OCaml module with a variant type, pattern matching and a printf call highlighted",
+              "sha256": "c86ab142104a529b3790fedf7f96f257a35d62288e7f40d2993eb9d34da89200",
+              "width": 1600,
+              "height": 1000
+            }
+          }
+        }
       ]
     },
     {
@@ -126,6 +463,34 @@
       "categories": [
         "syntax",
         "official"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "61c08b3257d70a19e953bd5fd67ffe9e6f8ed0b9",
+          "contentHash": "7902118f46dbb929ae57074bfd3adf613d3c64bde4690c9969a37fbe5d9511dd",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "Julia Syntax",
+          "contributes": [
+            {
+              "kind": "syntaxes",
+              "name": "Julia",
+              "detail": ".jl"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Cc-kris/sirius-plugins",
+          "images": {
+            "cover": {
+              "path": "plugins/julia/images/cover.png",
+              "alt": "A Julia function with a docstring, parametric types and a struct highlighted",
+              "sha256": "f0a05865a39625bf590c5989ef5f929059abfb411927a1f013cb7901d1fb55c9",
+              "width": 1600,
+              "height": 1000
+            }
+          }
+        }
       ]
     },
     {
@@ -140,6 +505,49 @@
       "categories": [
         "syntax",
         "official"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "61c08b3257d70a19e953bd5fd67ffe9e6f8ed0b9",
+          "contentHash": "7d7fe1b11c3e12fef2e97d2552b8a839f0619f0cd30bd1a58c24aeeaf651cee3",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "Haskell Syntax",
+          "contributes": [
+            {
+              "kind": "syntaxes",
+              "name": "Haskell",
+              "detail": ".hs, .hsig, .hs-boot"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "Literate Haskell",
+              "detail": ".lhs"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "Cabal",
+              "detail": ".cabal"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "Cabal Project",
+              "detail": "cabal.project, cabal.project.local, cabal.project.freeze"
+            }
+          ],
+          "license": "MIT AND BSD-3-Clause",
+          "repository": "https://github.com/Cc-kris/sirius-plugins",
+          "images": {
+            "cover": {
+              "path": "plugins/haskell/images/cover.png",
+              "alt": "A Haskell module with a language pragma, type signatures, a data type and a do block highlighted",
+              "sha256": "333304f97a4e7f9a5d2ee19b2bdb5183a8059a2119ecb85134ecd0ebe980b51d",
+              "width": 1600,
+              "height": 1000
+            }
+          }
+        }
       ]
     },
     {
@@ -154,6 +562,34 @@
       "categories": [
         "syntax",
         "official"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "61c08b3257d70a19e953bd5fd67ffe9e6f8ed0b9",
+          "contentHash": "5a5dd71bd7551f12df5cfd3e1eaf757a8b1106503e40e9a530df5ee2ee7fa003",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "Erlang Syntax",
+          "contributes": [
+            {
+              "kind": "syntaxes",
+              "name": "Erlang",
+              "detail": ".erl, .hrl, .escript, .app.src, rebar.config"
+            }
+          ],
+          "license": "MIT AND Apache-2.0",
+          "repository": "https://github.com/Cc-kris/sirius-plugins",
+          "images": {
+            "cover": {
+              "path": "plugins/erlang/images/cover.png",
+              "alt": "An Erlang counter module with attributes, a record, atoms and receive blocks highlighted",
+              "sha256": "b51a83c323b4bb44c229c05bfad76505fb9adba3ae01c298f0da48b8b15563c5",
+              "width": 1600,
+              "height": 1000
+            }
+          }
+        }
       ]
     },
     {
@@ -168,6 +604,50 @@
       "categories": [
         "syntax",
         "official"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "61c08b3257d70a19e953bd5fd67ffe9e6f8ed0b9",
+          "contentHash": "1478418b61aac7005413c1cc1c24cf3087444a45bd4eb9a7ad818df70d9f4d7d",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "JSP Syntax",
+          "contributes": [
+            {
+              "kind": "syntaxes",
+              "name": "JSP",
+              "detail": ".jsp, .jspf, .tag"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "HTML grammar dependency"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "Java grammar dependency"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "CSS grammar dependency"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "JavaScript grammar dependency"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Cc-kris/sirius-plugins",
+          "images": {
+            "cover": {
+              "path": "plugins/jsp/images/cover.png",
+              "alt": "A JSP page with directives, a scriptlet, EL expressions, a JSTL loop, CSS and JavaScript highlighted",
+              "sha256": "922e60b11b4a73c56eebf28ece76e39f5cca8f23291351baa2cb7b80863635a8",
+              "width": 1600,
+              "height": 1000
+            }
+          }
+        }
       ]
     },
     {
@@ -182,6 +662,25 @@
       "categories": [
         "languages",
         "official"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "61c08b3257d70a19e953bd5fd67ffe9e6f8ed0b9",
+          "contentHash": "28c7732884f4743271f470c621a81daee4b6de4632007fb92aa60d83c5f2db1b",
+          "execution": "data",
+          "minimumOrca": "1.4.245",
+          "name": "Nix Syntax",
+          "contributes": [
+            {
+              "kind": "syntaxes",
+              "name": "Nix",
+              "detail": ".nix"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Cc-kris/sirius-plugins"
+        }
       ]
     },
     {
@@ -196,6 +695,35 @@
       "categories": [
         "languages",
         "official"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "61c08b3257d70a19e953bd5fd67ffe9e6f8ed0b9",
+          "contentHash": "2816a8eaca3f8dd53dd17b3838707eeba1a9b56da421d843efb5de7bbb1a2a59",
+          "execution": "data",
+          "minimumOrca": "1.4.245",
+          "name": "Godot Syntax",
+          "contributes": [
+            {
+              "kind": "syntaxes",
+              "name": "GDScript",
+              "detail": ".gd"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "Godot Resource",
+              "detail": ".tscn, .tres, .escn, .godot, .import, .remap, .gdextension"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "Godot Shader",
+              "detail": ".gdshader, .gdshaderinc"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Cc-kris/sirius-plugins"
+        }
       ]
     },
     {
@@ -210,6 +738,29 @@
       "categories": [
         "languages",
         "official"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "61c08b3257d70a19e953bd5fd67ffe9e6f8ed0b9",
+          "contentHash": "cb181e23f878a1131252d34210752fc45b43e7ab1aad079f02bc42d2ca23481e",
+          "execution": "data",
+          "minimumOrca": "1.4.245",
+          "name": "LaTeX Syntax",
+          "contributes": [
+            {
+              "kind": "syntaxes",
+              "name": "LaTeX",
+              "detail": ".tex, .ltx, .sty"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "TeX grammar dependency"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Cc-kris/sirius-plugins"
+        }
       ]
     },
     {
@@ -224,6 +775,25 @@
       "categories": [
         "languages",
         "official"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "61c08b3257d70a19e953bd5fd67ffe9e6f8ed0b9",
+          "contentHash": "bedabfee9b84af62f8a7b1474651423352cd56f09df1e974d89bf6377d2cef19",
+          "execution": "data",
+          "minimumOrca": "1.4.245",
+          "name": "VHDL Syntax",
+          "contributes": [
+            {
+              "kind": "syntaxes",
+              "name": "VHDL",
+              "detail": ".vhd, .vhdl, .vho, .vht"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Cc-kris/sirius-plugins"
+        }
       ]
     },
     {
@@ -238,6 +808,25 @@
       "categories": [
         "languages",
         "official"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "61c08b3257d70a19e953bd5fd67ffe9e6f8ed0b9",
+          "contentHash": "60b0ec85f265c7acefe245a4f7bab83910630eef5f3ca092922d6a445c17319c",
+          "execution": "data",
+          "minimumOrca": "1.4.245",
+          "name": "VCL Syntax",
+          "contributes": [
+            {
+              "kind": "syntaxes",
+              "name": "VCL",
+              "detail": ".vcl"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Cc-kris/sirius-plugins"
+        }
       ]
     },
     {
@@ -252,6 +841,34 @@
       "categories": [
         "languages",
         "official"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "61c08b3257d70a19e953bd5fd67ffe9e6f8ed0b9",
+          "contentHash": "3d2c22ea7f9a7cdd57f6f641afff46f5e781005e6e47b85bf53c2a238691b699",
+          "execution": "data",
+          "minimumOrca": "1.4.245",
+          "name": "QML Syntax",
+          "contributes": [
+            {
+              "kind": "syntaxes",
+              "name": "QML",
+              "detail": ".qml"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "QML Module Definition",
+              "detail": "qmldir"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "JavaScript grammar dependency"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Cc-kris/sirius-plugins"
+        }
       ]
     },
     {
@@ -266,6 +883,25 @@
       "categories": [
         "languages",
         "official"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "61c08b3257d70a19e953bd5fd67ffe9e6f8ed0b9",
+          "contentHash": "a03685759e0f613b6b627bd0fe79813b77b1e75d029b57cd90d4a652e9d805dc",
+          "execution": "data",
+          "minimumOrca": "1.4.245",
+          "name": "Taxi Timesheets Syntax",
+          "contributes": [
+            {
+              "kind": "syntaxes",
+              "name": "Taxi",
+              "detail": ".tks"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Cc-kris/sirius-plugins"
+        }
       ]
     },
     {
@@ -280,6 +916,29 @@
       "categories": [
         "languages",
         "official"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "61c08b3257d70a19e953bd5fd67ffe9e6f8ed0b9",
+          "contentHash": "414985b44cc14acdbb9fe43391eb6082aa7407c4009ee115922d1abe3493b87e",
+          "execution": "data",
+          "minimumOrca": "1.4.245",
+          "name": "HTTP Request Files",
+          "contributes": [
+            {
+              "kind": "syntaxes",
+              "name": "HTTP",
+              "detail": ".http, .rest"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "JSON body grammar dependency"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Cc-kris/sirius-plugins"
+        }
       ]
     },
     {
@@ -294,6 +953,25 @@
       "categories": [
         "languages",
         "official"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "61c08b3257d70a19e953bd5fd67ffe9e6f8ed0b9",
+          "contentHash": "f3bbe26ec2f06a52dda7428d5ad9a36a28679e6acd519e10ed715965cb8a6844",
+          "execution": "data",
+          "minimumOrca": "1.4.245",
+          "name": "systemd Unit Files",
+          "contributes": [
+            {
+              "kind": "syntaxes",
+              "name": "systemd unit",
+              "detail": ".service, .socket, .timer, .target, .path, .mount, .automount, .swap, .slice, .scope, .device, .snapshot, .link, .netdev, .network, .nspawn, .dnssd, .container, .volume, .kube"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Cc-kris/sirius-plugins"
+        }
       ]
     },
     {
@@ -308,6 +986,25 @@
       "categories": [
         "editors",
         "official"
+      ],
+      "releases": [
+        {
+          "version": "2.0.1",
+          "commit": "61c08b3257d70a19e953bd5fd67ffe9e6f8ed0b9",
+          "contentHash": "d6f764fc8bc575a5cc60562c1526ceeb67b5e9e12a16e917de75346627fa38e0",
+          "execution": "sandboxed-ui",
+          "minimumOrca": "1.4.248",
+          "name": "Word Document Viewer",
+          "contributes": [
+            {
+              "kind": "customEditors",
+              "name": "Word Preview",
+              "detail": ".docx"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Cc-kris/sirius-plugins"
+        }
       ]
     },
     {
@@ -322,6 +1019,34 @@
       "categories": [
         "editors",
         "official"
+      ],
+      "releases": [
+        {
+          "version": "2.0.1",
+          "commit": "61c08b3257d70a19e953bd5fd67ffe9e6f8ed0b9",
+          "contentHash": "23d4bc225aab9a97db44bf957209afd509b76f2ee6e2559ed4bdd55a357b3a67",
+          "execution": "sandboxed-ui",
+          "minimumOrca": "1.4.248",
+          "name": "Image Markup",
+          "contributes": [
+            {
+              "kind": "customEditors",
+              "name": "Markup",
+              "detail": ".png, .jpg, .jpeg, .webp, .gif, .bmp, .avif"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Cc-kris/sirius-plugins",
+          "images": {
+            "cover": {
+              "path": "plugins/image-markup/images/cover.webp",
+              "alt": "A sunlit reading nook in Image Markup, with a red ellipse around the chair and an arrow pointing to it from a Cozy corner label",
+              "sha256": "45a43a6c45b04e0382050cb9c78f90a18cf3146cc79163d049c2fa6d082d7137",
+              "width": 1600,
+              "height": 1000
+            }
+          }
+        }
       ]
     },
     {
@@ -336,6 +1061,24 @@
       "categories": [
         "games",
         "official"
+      ],
+      "releases": [
+        {
+          "version": "1.2.3",
+          "commit": "61c08b3257d70a19e953bd5fd67ffe9e6f8ed0b9",
+          "contentHash": "e869f119c78f9c69ea52743485bccf7ca1474c8b0055aeac17bf208c05f33cc2",
+          "execution": "sandboxed-ui",
+          "minimumOrca": "1.4.245",
+          "name": "SiriusAgent Run",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Orca Run"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Cc-kris/sirius-plugins"
+        }
       ]
     },
     {
@@ -350,6 +1093,28 @@
       "categories": [
         "icons",
         "official"
+      ],
+      "releases": [
+        {
+          "version": "1.2.0",
+          "commit": "61c08b3257d70a19e953bd5fd67ffe9e6f8ed0b9",
+          "contentHash": "7428f53588007da62f1bd3510bf30b111f7c13405f3bbf2b923586090ec610a5",
+          "execution": "data",
+          "minimumOrca": "1.4.245",
+          "name": "Material Icon Theme for SiriusAgent",
+          "contributes": [
+            {
+              "kind": "iconThemes",
+              "name": "Material Icons"
+            },
+            {
+              "kind": "iconThemes",
+              "name": "Material Icons (Light)"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Cc-kris/sirius-plugins"
+        }
       ]
     },
     {
@@ -364,6 +1129,50 @@
       "categories": [
         "editors",
         "official"
+      ],
+      "releases": [
+        {
+          "version": "2.0.1",
+          "commit": "61c08b3257d70a19e953bd5fd67ffe9e6f8ed0b9",
+          "contentHash": "0e2168853ceb33bdc50fec4657d9512b90413e291591453aa37204fd8fd62871",
+          "execution": "sandboxed-ui",
+          "minimumOrca": "1.4.248",
+          "name": "SQLite Browser",
+          "contributes": [
+            {
+              "kind": "customEditors",
+              "name": "SQLite",
+              "detail": ".db, .sqlite, .sqlite3, .db3"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Cc-kris/sirius-plugins",
+          "images": {
+            "cover": {
+              "path": "plugins/sqlite-browser/images/cover.png",
+              "alt": "A music database in SiriusAgent: tracks sorted by length, filtered to lyrics with night, and the selected cell's full text below the grid",
+              "sha256": "b1d09b818f47e3d82df9c4ac432fc2ef1f0d94e6e9d2532aef2b2fcce7fbbc27",
+              "width": 1600,
+              "height": 1000
+            },
+            "screenshots": [
+              {
+                "path": "plugins/sqlite-browser/images/query.png",
+                "alt": "A SQL query over the tracks table, its rows sorted by length and filtered by title, in a light theme",
+                "sha256": "7d1078ccb573bb3d746bc7a6c5543ab1ec5fe8c9bfdda8e5e2e08574f7dd2dba",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "plugins/sqlite-browser/images/schema.png",
+                "alt": "The schema page listing the CREATE statement of every table, view, index and trigger",
+                "sha256": "d0cddaa1f820242ae286ef606d23ef69ee4afad4328b28ee83070016471779f3",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          }
+        }
       ]
     },
     {
@@ -378,6 +1187,34 @@
       "categories": [
         "syntax",
         "official"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "61c08b3257d70a19e953bd5fd67ffe9e6f8ed0b9",
+          "contentHash": "9c20eebd92f6faf164acc90f61e086b5ec159f2c058132288d2126c805abbf72",
+          "execution": "data",
+          "minimumOrca": "1.4.245",
+          "name": "Odin Syntax",
+          "contributes": [
+            {
+              "kind": "syntaxes",
+              "name": "Odin",
+              "detail": ".odin"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Cc-kris/sirius-plugins",
+          "images": {
+            "cover": {
+              "path": "plugins/odin/images/cover.png",
+              "alt": "An Odin module with a Vec2 struct, require_results attribute, procedure and nested block comment highlighted",
+              "sha256": "3c3919cfe362caa35381e1a5cb9fb3204475dc64e2a074c753a2ee7730f4777d",
+              "width": 1600,
+              "height": 1000
+            }
+          }
+        }
       ]
     },
     {
@@ -392,6 +1229,43 @@
       "categories": [
         "syntax",
         "official"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "61c08b3257d70a19e953bd5fd67ffe9e6f8ed0b9",
+          "contentHash": "6d08844dd7ae9e20acb3fbb8f280485ceabf57344f375f0585eb30cf5dcbfed8",
+          "execution": "data",
+          "minimumOrca": "1.4.245",
+          "name": "Jinja Syntax",
+          "contributes": [
+            {
+              "kind": "syntaxes",
+              "name": "Jinja",
+              "detail": ".j2, .jinja, .jinja2"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "Jinja HTML",
+              "detail": ".html.j2, .htm.j2, .xhtml.j2, .html.jinja, .htm.jinja, .xhtml.jinja, .html.jinja2, .htm.jinja2, .xhtml.jinja2"
+            },
+            {
+              "kind": "syntaxes",
+              "name": "HTML grammar dependency"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Cc-kris/sirius-plugins",
+          "images": {
+            "cover": {
+              "path": "plugins/jinja/images/cover.png",
+              "alt": "An HTML Jinja template with extends, block, for loop, filter expressions and HTML attributes highlighted",
+              "sha256": "52081e305fc5a29b3100078be62d121edcd8973930ac148ab89e69bcc6c248ff",
+              "width": 1600,
+              "height": 1000
+            }
+          }
+        }
       ]
     },
     {
@@ -406,6 +1280,34 @@
       "categories": [
         "syntax",
         "official"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "commit": "61c08b3257d70a19e953bd5fd67ffe9e6f8ed0b9",
+          "contentHash": "522089f0b48ab8afb6f4bb4cf724899b10386bb38e3c2b58b2301c97b038d129",
+          "execution": "data",
+          "minimumOrca": "1.4.245",
+          "name": "ArkTS Syntax",
+          "contributes": [
+            {
+              "kind": "syntaxes",
+              "name": "ArkTS",
+              "detail": ".ets, .d.ets"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Cc-kris/sirius-plugins",
+          "images": {
+            "cover": {
+              "path": "plugins/arkts/images/cover.png",
+              "alt": "An ArkTS component with Entry, Component, State, Watch and Builder decorators and a struct declaration highlighted",
+              "sha256": "cd798d4536ea9b434ef0af77f2b606bde7d920f3bf22fc87981d16cb57f6f0ca",
+              "width": 1600,
+              "height": 1000
+            }
+          }
+        }
       ]
     },
     {
@@ -420,6 +1322,33 @@
       "categories": [
         "interface-language",
         "official"
+      ],
+      "releases": [
+        {
+          "version": "0.1.7",
+          "commit": "61c08b3257d70a19e953bd5fd67ffe9e6f8ed0b9",
+          "contentHash": "8f25e008c172216c346705dd9ad0f1ae9e45c7f287efd610a0d358f9e0f20af7",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "Tiếng Việt",
+          "contributes": [
+            {
+              "kind": "languagePacks",
+              "name": "vi"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Cc-kris/sirius-plugins",
+          "images": {
+            "cover": {
+              "path": "plugins/vietnamese/images/cover.webp",
+              "alt": "Vietnamese language pack artwork showing Việt in an ivory speech tile",
+              "sha256": "401ad2ab510afef470cad95d2cce1e796fc76a9b5f72664f0666045ffdf940be",
+              "width": 800,
+              "height": 500
+            }
+          }
+        }
       ]
     },
     {
@@ -434,6 +1363,33 @@
       "categories": [
         "interface-language",
         "official"
+      ],
+      "releases": [
+        {
+          "version": "0.1.7",
+          "commit": "61c08b3257d70a19e953bd5fd67ffe9e6f8ed0b9",
+          "contentHash": "f076ccaf109b0b549517774f428485ab031d6deec9ba9c3a0c6f229eb03a7b9e",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "Italiano",
+          "contributes": [
+            {
+              "kind": "languagePacks",
+              "name": "it"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Cc-kris/sirius-plugins",
+          "images": {
+            "cover": {
+              "path": "plugins/italian/images/cover.webp",
+              "alt": "Italian language pack artwork showing Ita in an ivory speech tile",
+              "sha256": "452a70f28426d5bbe6519419ae7c83c9914d0cb46cfcb9397562fc3d3763752f",
+              "width": 800,
+              "height": 500
+            }
+          }
+        }
       ]
     },
     {
@@ -448,6 +1404,33 @@
       "categories": [
         "interface-language",
         "official"
+      ],
+      "releases": [
+        {
+          "version": "0.1.5",
+          "commit": "61c08b3257d70a19e953bd5fd67ffe9e6f8ed0b9",
+          "contentHash": "f9b5832032a074826d59885fa82c60170504ade8250d4b225a88bf307889ad04",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "Українська",
+          "contributes": [
+            {
+              "kind": "languagePacks",
+              "name": "uk"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Cc-kris/sirius-plugins",
+          "images": {
+            "cover": {
+              "path": "plugins/ukrainian/images/cover.webp",
+              "alt": "Ukrainian language pack artwork showing Укр in an ivory speech tile",
+              "sha256": "e41231e8df88da4e09c205d6d933ad36c8c2006277a16ff0470d67eb1df9e275",
+              "width": 800,
+              "height": 500
+            }
+          }
+        }
       ]
     },
     {
@@ -462,6 +1445,33 @@
       "categories": [
         "interface-language",
         "official"
+      ],
+      "releases": [
+        {
+          "version": "0.1.4",
+          "commit": "61c08b3257d70a19e953bd5fd67ffe9e6f8ed0b9",
+          "contentHash": "144bf0f94d4c4029b300afe330e8b7010bc3645736a05c562b03e7d5bacf1f98",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "Polski",
+          "contributes": [
+            {
+              "kind": "languagePacks",
+              "name": "pl"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Cc-kris/sirius-plugins",
+          "images": {
+            "cover": {
+              "path": "plugins/polish/images/cover.webp",
+              "alt": "Polish language pack artwork showing Pol in an ivory speech tile",
+              "sha256": "bbc51d48af3b0ddf010d78969a008d8f8ea3105f00a5043ddb2bb128568ad02a",
+              "width": 800,
+              "height": 500
+            }
+          }
+        }
       ]
     },
     {
@@ -476,6 +1486,33 @@
       "categories": [
         "interface-language",
         "official"
+      ],
+      "releases": [
+        {
+          "version": "0.1.1",
+          "commit": "61c08b3257d70a19e953bd5fd67ffe9e6f8ed0b9",
+          "contentHash": "45fcc7ba3808e38784ecc6c47f24c01d9d463affeb3b720d0945e73418def4bb",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "ไทย",
+          "contributes": [
+            {
+              "kind": "languagePacks",
+              "name": "th"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Cc-kris/sirius-plugins",
+          "images": {
+            "cover": {
+              "path": "plugins/thai/images/cover.webp",
+              "alt": "Thai language pack artwork showing ไทย in an ivory speech tile",
+              "sha256": "f1fbc6e9e806677289bb01455d7802276ad97dc6b05739270119de6676bd5b5d",
+              "width": 800,
+              "height": 500
+            }
+          }
+        }
       ]
     },
     {
@@ -490,6 +1527,33 @@
       "categories": [
         "interface-language",
         "official"
+      ],
+      "releases": [
+        {
+          "version": "0.1.1",
+          "commit": "61c08b3257d70a19e953bd5fd67ffe9e6f8ed0b9",
+          "contentHash": "e6e1c9f0ec4bba9c3e6c03c6cd80a8122a8bb997d5c623e4fd6179dfd1373332",
+          "execution": "data",
+          "minimumOrca": "1.4.246",
+          "name": "Bahasa Indonesia",
+          "contributes": [
+            {
+              "kind": "languagePacks",
+              "name": "id"
+            }
+          ],
+          "license": "MIT",
+          "repository": "https://github.com/Cc-kris/sirius-plugins",
+          "images": {
+            "cover": {
+              "path": "plugins/indonesian/images/cover.webp",
+              "alt": "Indonesian language pack artwork showing Ind in an ivory speech tile",
+              "sha256": "72a197f7b69c03624d7108708b112397a4c2e3966f54842eef33f8ae3f05c9b1",
+              "width": 800,
+              "height": 500
+            }
+          }
+        }
       ]
     }
   ]
