@@ -1,0 +1,37 @@
+{
+  "manifestVersion": 2,
+  "publisher": "cc-kris",
+  "version": "1.0.0",
+  "execution": "data",
+  "engines": {
+    "orca": ">=1.4.245"
+  },
+  "capabilities": [],
+  "id": "sirius-latex",
+  "name": "LaTeX Syntax",
+  "description": "为 LaTeX 文档提供语法高亮与语言支持。",
+  "license": "MIT",
+  "repository": "https://github.com/stablyai/orca-plugins/tree/main/plugins/latex",
+  "contributes": {
+    "syntaxes": [
+      {
+        "id": "latex",
+        "title": "LaTeX",
+        "scopeName": "text.tex.latex",
+        "path": "syntaxes/latex.tmLanguage.json",
+        "configuration": "syntaxes/language-configuration.json",
+        "extensions": [
+          ".tex",
+          ".ltx",
+          ".sty"
+        ]
+      },
+      {
+        "id": "tex",
+        "title": "TeX grammar dependency",
+        "scopeName": "text.tex",
+        "path": "syntaxes/tex.tmLanguage.json"
+      }
+    ]
+  }
+}

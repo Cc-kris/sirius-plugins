@@ -1,0 +1,39 @@
+{
+  "manifestVersion": 2,
+  "id": "sirius-image-markup",
+  "publisher": "cc-kris",
+  "name": "Image Markup",
+  "version": "2.0.1",
+  "execution": "sandboxed-ui",
+  "description": "在 SiriusAgent 内直接对图片进行圈选、箭头与文字批注。",
+  "license": "MIT",
+  "repository": "https://github.com/stablyai/orca-plugins/tree/main/plugins/image-markup",
+  "engines": {
+    "orca": ">=1.4.248"
+  },
+  "contributes": {
+    "customEditors": [
+      {
+        "id": "markup",
+        "title": "Markup",
+        "extensions": [
+          ".png",
+          ".jpg",
+          ".jpeg",
+          ".webp",
+          ".gif",
+          ".bmp",
+          ".avif"
+        ],
+        "entry": "editor/index.html",
+        "priority": "default",
+        "contentKind": "bytes"
+      }
+    ]
+  },
+  "capabilities": [],
+  "cover": {
+    "path": "images/cover.webp",
+    "alt": "A sunlit reading nook in Image Markup, with a red ellipse around the chair and an arrow pointing to it from a Cozy corner label"
+  }
+}

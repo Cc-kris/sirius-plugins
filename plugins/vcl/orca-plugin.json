@@ -1,0 +1,29 @@
+{
+  "manifestVersion": 2,
+  "id": "sirius-vcl",
+  "publisher": "cc-kris",
+  "name": "VCL Syntax",
+  "version": "1.0.0",
+  "execution": "data",
+  "description": "为 Varnish VCL 配置提供语法高亮与语言支持。",
+  "license": "MIT",
+  "repository": "https://github.com/stablyai/orca-plugins/tree/main/plugins/vcl",
+  "engines": {
+    "orca": ">=1.4.245"
+  },
+  "contributes": {
+    "syntaxes": [
+      {
+        "id": "vcl",
+        "title": "VCL",
+        "scopeName": "source.vcl",
+        "path": "syntaxes/vcl.tmLanguage.json",
+        "configuration": "syntaxes/language-configuration.json",
+        "extensions": [
+          ".vcl"
+        ]
+      }
+    ]
+  },
+  "capabilities": []
+}

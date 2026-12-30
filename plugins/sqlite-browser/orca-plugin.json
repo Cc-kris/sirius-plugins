@@ -1,0 +1,49 @@
+{
+  "manifestVersion": 2,
+  "id": "sirius-sqlite-browser",
+  "publisher": "cc-kris",
+  "name": "SQLite Browser",
+  "version": "2.0.1",
+  "execution": "sandboxed-ui",
+  "description": "在 SiriusAgent 内直接查看 SQLite 数据库表结构与数据记录。",
+  "license": "MIT",
+  "repository": "https://github.com/stablyai/orca-plugins/tree/main/plugins/sqlite-browser",
+  "engines": {
+    "orca": ">=1.4.248"
+  },
+  "contributes": {
+    "customEditors": [
+      {
+        "id": "sqlite",
+        "title": "SQLite",
+        "extensions": [
+          ".db",
+          ".sqlite",
+          ".sqlite3",
+          ".db3"
+        ],
+        "entry": "editor/index.html",
+        "priority": "default",
+        "contentKind": "bytes",
+        "frame": "isolated"
+      }
+    ]
+  },
+  "capabilities": [],
+  "cover": {
+    "path": "images/cover.png",
+    "alt": "A music database in Orca: tracks sorted by length, filtered to lyrics with night, and the selected cell's full text below the grid"
+  },
+  "screenshots": [
+    {
+      "path": "images/query.png",
+      "alt": "A SQL query over the tracks table, its rows sorted by length and filtered by title, in a light theme",
+      "caption": "Query, sort and filter"
+    },
+    {
+      "path": "images/schema.png",
+      "alt": "The schema page listing the CREATE statement of every table, view, index and trigger",
+      "caption": "Every table, view, index and trigger"
+    }
+  ]
+}

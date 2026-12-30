@@ -1,0 +1,27 @@
+{
+  "manifestVersion": 2,
+  "id": "ukrainian",
+  "publisher": "cc-kris",
+  "name": "Українська",
+  "version": "0.1.5",
+  "description": "SiriusAgent 乌克兰语界面语言包。",
+  "execution": "data",
+  "license": "MIT",
+  "repository": "https://github.com/stablyai/orca-plugins/tree/main/plugins/ukrainian",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "contributes": {
+    "languagePacks": [
+      {
+        "locale": "uk",
+        "path": "locales/uk.json",
+        "displayName": "Українська"
+      }
+    ]
+  },
+  "cover": {
+    "path": "images/cover.webp",
+    "alt": "Ukrainian language pack artwork showing Укр in an ivory speech tile"
+  }
+}

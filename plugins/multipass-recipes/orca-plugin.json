@@ -1,0 +1,33 @@
+{
+  "manifestVersion": 2,
+  "id": "sirius-multipass-recipes",
+  "publisher": "cc-kris",
+  "name": "Multipass VM Recipes",
+  "version": "2.0.1",
+  "execution": "declarative",
+  "description": "开箱即用的 Multipass 虚拟机工作区生命周期模板（创建、挂起、恢复、销毁）。",
+  "license": "MIT",
+  "repository": "https://github.com/stablyai/orca-plugins/tree/main/plugins/multipass-recipes",
+  "engines": {
+    "orca": ">=1.4.245"
+  },
+  "contributes": {
+    "vmRecipes": [
+      {
+        "path": "recipes/ubuntu-lts.json"
+      }
+    ]
+  },
+  "capabilities": [],
+  "cover": {
+    "path": "images/cover.png",
+    "alt": "The Multipass Ubuntu LTS recipe with its create, suspend, resume and destroy commands"
+  },
+  "screenshots": [
+    {
+      "path": "images/session.png",
+      "alt": "A terminal on a Multipass machine created by the recipe",
+      "caption": "Machine terminal"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "manifestVersion": 2,
+  "id": "sirius-runner",
+  "publisher": "cc-kris",
+  "name": "SiriusAgent Run",
+  "version": "1.2.3",
+  "execution": "sandboxed-ui",
+  "description": "一款运行在 SiriusAgent 侧边栏的离线无尽跑酷小游戏。",
+  "license": "MIT",
+  "repository": "https://github.com/stablyai/orca-plugins/tree/main/plugins/orca-runner",
+  "engines": {
+    "orca": ">=1.4.245"
+  },
+  "contributes": {
+    "panels": [
+      {
+        "id": "runner",
+        "title": "Orca Run",
+        "icon": "zap",
+        "entry": "panel/index.html"
+      }
+    ]
+  },
+  "capabilities": []
+}

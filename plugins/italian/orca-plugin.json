@@ -1,0 +1,27 @@
+{
+  "manifestVersion": 2,
+  "id": "italian",
+  "publisher": "cc-kris",
+  "name": "Italiano",
+  "version": "0.1.7",
+  "description": "SiriusAgent 意大利语界面语言包。",
+  "execution": "data",
+  "license": "MIT",
+  "repository": "https://github.com/stablyai/orca-plugins/tree/main/plugins/italian",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "contributes": {
+    "languagePacks": [
+      {
+        "locale": "it",
+        "path": "locales/it.json",
+        "displayName": "Italiano"
+      }
+    ]
+  },
+  "cover": {
+    "path": "images/cover.webp",
+    "alt": "Italian language pack artwork showing Ita in an ivory speech tile"
+  }
+}

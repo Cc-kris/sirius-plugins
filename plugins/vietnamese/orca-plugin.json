@@ -1,0 +1,27 @@
+{
+  "manifestVersion": 2,
+  "id": "sirius-vietnamese",
+  "publisher": "cc-kris",
+  "name": "Tiếng Việt",
+  "version": "0.1.7",
+  "description": "SiriusAgent 越南语界面语言包。",
+  "execution": "data",
+  "license": "MIT",
+  "repository": "https://github.com/stablyai/orca-plugins/tree/main/plugins/vietnamese",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "contributes": {
+    "languagePacks": [
+      {
+        "locale": "vi",
+        "path": "locales/vi.json",
+        "displayName": "Tiếng Việt"
+      }
+    ]
+  },
+  "cover": {
+    "path": "images/cover.webp",
+    "alt": "Vietnamese language pack artwork showing Việt in an ivory speech tile"
+  }
+}

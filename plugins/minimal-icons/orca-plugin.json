@@ -1,0 +1,35 @@
+{
+  "manifestVersion": 2,
+  "id": "sirius-minimal-icons",
+  "publisher": "cc-kris",
+  "name": "SiriusAgent Minimal Icons",
+  "version": "2.1.0",
+  "execution": "data",
+  "description": "极简黑白风格文件图标包，覆盖常见源码、C++、汇编与编译产物文件。",
+  "license": "MIT",
+  "repository": "https://github.com/stablyai/orca-plugins/tree/main/plugins/minimal-icons",
+  "engines": {
+    "orca": ">=1.4.245"
+  },
+  "contributes": {
+    "iconThemes": [
+      {
+        "id": "minimal",
+        "title": "Minimal",
+        "path": "icons/theme.json"
+      }
+    ]
+  },
+  "capabilities": [],
+  "cover": {
+    "path": "images/cover.png",
+    "alt": "The Minimal icons in the file explorer and eight of the icons the theme provides"
+  },
+  "screenshots": [
+    {
+      "path": "images/explorer.png",
+      "alt": "Minimal icons in the explorer and editor tabs",
+      "caption": "Explorer and tabs"
+    }
+  ]
+}

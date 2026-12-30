@@ -1,0 +1,29 @@
+{
+  "manifestVersion": 2,
+  "id": "sirius-material-icons",
+  "publisher": "cc-kris",
+  "name": "Material Icon Theme for SiriusAgent",
+  "version": "1.2.0",
+  "execution": "data",
+  "description": "Material 风格文件与目录图标集，让文件树层次更清晰。",
+  "license": "MIT",
+  "repository": "https://github.com/stablyai/orca-plugins/tree/main/plugins/material-icons",
+  "engines": {
+    "orca": ">=1.4.245"
+  },
+  "contributes": {
+    "iconThemes": [
+      {
+        "id": "material",
+        "title": "Material Icons",
+        "path": "icons/theme.json"
+      },
+      {
+        "id": "material-light",
+        "title": "Material Icons (Light)",
+        "path": "icons/theme-light.json"
+      }
+    ]
+  },
+  "capabilities": []
+}

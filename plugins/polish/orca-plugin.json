@@ -1,0 +1,27 @@
+{
+  "manifestVersion": 2,
+  "id": "polish",
+  "publisher": "cc-kris",
+  "name": "Polski",
+  "version": "0.1.4",
+  "description": "SiriusAgent 波兰语界面语言包。",
+  "execution": "data",
+  "license": "MIT",
+  "repository": "https://github.com/stablyai/orca-plugins/tree/main/plugins/polish",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "contributes": {
+    "languagePacks": [
+      {
+        "locale": "pl",
+        "path": "locales/pl.json",
+        "displayName": "Polski"
+      }
+    ]
+  },
+  "cover": {
+    "path": "images/cover.webp",
+    "alt": "Polish language pack artwork showing Pol in an ivory speech tile"
+  }
+}

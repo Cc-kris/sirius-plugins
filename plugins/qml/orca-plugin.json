@@ -1,0 +1,45 @@
+{
+  "manifestVersion": 2,
+  "id": "sirius-qml",
+  "publisher": "cc-kris",
+  "name": "QML Syntax",
+  "version": "1.0.0",
+  "execution": "data",
+  "description": "为 Qt QML 界面文件提供语法高亮与语言支持。",
+  "license": "MIT",
+  "repository": "https://github.com/stablyai/orca-plugins/tree/main/plugins/qml",
+  "engines": {
+    "orca": ">=1.4.245"
+  },
+  "contributes": {
+    "syntaxes": [
+      {
+        "id": "qml",
+        "title": "QML",
+        "scopeName": "source.qml",
+        "path": "syntaxes/qml.tmLanguage.json",
+        "configuration": "syntaxes/qml-configuration.json",
+        "extensions": [
+          ".qml"
+        ]
+      },
+      {
+        "id": "qmldir",
+        "title": "QML Module Definition",
+        "scopeName": "source.qmldir",
+        "path": "syntaxes/qmldir.tmLanguage.json",
+        "configuration": "syntaxes/qmldir-configuration.json",
+        "filenames": [
+          "qmldir"
+        ]
+      },
+      {
+        "id": "qml-javascript",
+        "title": "JavaScript grammar dependency",
+        "scopeName": "source.js",
+        "path": "syntaxes/javascript.tmLanguage.json"
+      }
+    ]
+  },
+  "capabilities": []
+}

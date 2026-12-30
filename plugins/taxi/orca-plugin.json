@@ -1,0 +1,29 @@
+{
+  "manifestVersion": 2,
+  "id": "sirius-taxi",
+  "publisher": "cc-kris",
+  "name": "Taxi Timesheets Syntax",
+  "version": "1.0.0",
+  "execution": "data",
+  "description": "为 Taxi 数据模型语言提供语法高亮与语言支持。",
+  "license": "MIT",
+  "repository": "https://github.com/stablyai/orca-plugins/tree/main/plugins/taxi",
+  "engines": {
+    "orca": ">=1.4.245"
+  },
+  "contributes": {
+    "syntaxes": [
+      {
+        "id": "taxi",
+        "title": "Taxi",
+        "scopeName": "source.taxi",
+        "path": "syntaxes/taxi.tmLanguage.json",
+        "configuration": "syntaxes/language-configuration.json",
+        "extensions": [
+          ".tks"
+        ]
+      }
+    ]
+  },
+  "capabilities": []
+}

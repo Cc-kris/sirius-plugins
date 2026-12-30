@@ -1,0 +1,48 @@
+{
+  "manifestVersion": 2,
+  "id": "sirius-systemd",
+  "publisher": "cc-kris",
+  "name": "systemd Unit Files",
+  "version": "1.0.0",
+  "execution": "data",
+  "description": "为 systemd 服务单元文件提供语法高亮与语言支持。",
+  "license": "MIT",
+  "repository": "https://github.com/stablyai/orca-plugins/tree/main/plugins/systemd",
+  "engines": {
+    "orca": ">=1.4.245"
+  },
+  "contributes": {
+    "syntaxes": [
+      {
+        "id": "systemd",
+        "title": "systemd unit",
+        "scopeName": "source.systemd",
+        "path": "syntaxes/systemd.tmLanguage.json",
+        "configuration": "syntaxes/language-configuration.json",
+        "extensions": [
+          ".service",
+          ".socket",
+          ".timer",
+          ".target",
+          ".path",
+          ".mount",
+          ".automount",
+          ".swap",
+          ".slice",
+          ".scope",
+          ".device",
+          ".snapshot",
+          ".link",
+          ".netdev",
+          ".network",
+          ".nspawn",
+          ".dnssd",
+          ".container",
+          ".volume",
+          ".kube"
+        ]
+      }
+    ]
+  },
+  "capabilities": []
+}

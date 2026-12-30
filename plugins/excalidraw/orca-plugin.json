@@ -1,0 +1,90 @@
+{
+  "manifestVersion": 2,
+  "id": "sirius-excalidraw",
+  "publisher": "cc-kris",
+  "name": "Excalidraw",
+  "version": "2.7.0",
+  "execution": "sandboxed-ui",
+  "description": "在 SiriusAgent 内直接查看并编辑 .excalidraw 手绘白板与流程图文件。",
+  "license": "MIT",
+  "repository": "https://github.com/stablyai/orca-plugins/tree/main/plugins/excalidraw",
+  "engines": {
+    "orca": ">=1.4.248"
+  },
+  "contributes": {
+    "customEditors": [
+      {
+        "id": "excalidraw",
+        "title": "Excalidraw",
+        "icon": "images/tab-icon.png",
+        "extensions": [
+          ".excalidraw",
+          ".excalidraw.json"
+        ],
+        "entry": "editor/index.html",
+        "priority": "default",
+        "frame": "isolated"
+      },
+      {
+        "id": "excalidraw-markdown",
+        "title": "Excalidraw",
+        "icon": "images/tab-icon.png",
+        "extensions": [
+          ".excalidraw.md"
+        ],
+        "entry": "editor/markdown.html",
+        "priority": "default",
+        "frame": "isolated"
+      },
+      {
+        "id": "excalidraw-svg",
+        "title": "Excalidraw",
+        "icon": "images/tab-icon.png",
+        "extensions": [
+          ".excalidraw.svg"
+        ],
+        "entry": "editor/image.html",
+        "priority": "default",
+        "frame": "isolated"
+      },
+      {
+        "id": "excalidraw-png",
+        "title": "Excalidraw",
+        "icon": "images/tab-icon.png",
+        "extensions": [
+          ".excalidraw.png"
+        ],
+        "entry": "editor/image.html",
+        "priority": "default",
+        "contentKind": "bytes",
+        "frame": "isolated"
+      }
+    ],
+    "newFiles": [
+      {
+        "id": "drawing",
+        "title": "New Excalidraw drawing",
+        "extension": ".excalidraw",
+        "template": "templates/empty.excalidraw",
+        "icon": "images/tab-icon.png"
+      }
+    ]
+  },
+  "capabilities": [],
+  "cover": {
+    "path": "images/cover.png",
+    "alt": "A hand-drawn architecture sketch of a web app, API gateway, services and database open in the Excalidraw editor"
+  },
+  "screenshots": [
+    {
+      "path": "images/editing.png",
+      "alt": "A box in the sketch selected, with Excalidraw's stroke, fill and font options beside it",
+      "caption": "Editing a diagram"
+    },
+    {
+      "path": "images/dark.png",
+      "alt": "The same sketch in Excalidraw's dark theme",
+      "caption": "Follows Orca's dark theme"
+    }
+  ]
+}
