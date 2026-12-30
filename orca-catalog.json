@@ -1565,7 +1565,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/0xgsvs/aeri-remote/0.5.2"
       },
-      "description": "Control Aeri (formerly ytm-rs) from SiriusAgent over its local remote WebSocket: now playing, playback controls, queue, status bar and shortcuts.",
+      "description": "通过本地远程 WebSocket 在 SiriusAgent 中控制 Aeri（原 ytm-rs）：查看正在播放、播放控制、队列、状态栏与快捷键。",
       "categories": [
         "panels",
         "commands",
@@ -2474,7 +2474,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/3vis3/opencode-profiles/0.5.0"
       },
-      "description": "Switch agents in native OpenCode 2 chats on macOS, Windows and Linux. Install the companion from the README.",
+      "description": "在 macOS、Windows 和 Linux 的原生 OpenCode 2 对话中切换智能体，需按 README 安装配套组件。",
       "categories": [
         "panels",
         "commands"
@@ -2527,7 +2527,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/403nvforbidden/seashanty/0.3.4"
       },
-      "description": "See which agent works in which project in SiriusAgent, which one needs you, and who worked when. You need no bots. Mac only, no network use. It asks for full access because it runs the SiriusAgent command.",
+      "description": "在 SiriusAgent 中查看哪个智能体正在哪个项目工作、哪个需要你处理以及工作时段。无需 Bot，仅限 macOS 且无网络访问；因需运行 SiriusAgent 命令而请求完整权限。",
       "categories": [
         "panels",
         "commands",
@@ -3556,7 +3556,7 @@
         "ref": "refs/tags/aaronjacques/heavylift/takt/0.5.0",
         "path": "extensions/orca"
       },
-      "description": "Heavylift's Fleet and Accounts in SiriusAgent's sidebar: machines, running and queued jobs, the event log, and each agent account's usage, with the same controls as its Herdr panel. Heavylift builds on Takt.",
+      "description": "在 SiriusAgent 侧边栏查看 Heavylift 集群与账号：主机状态、运行中与排队任务、事件日志及各智能体账号用量，操作体验与 Herdr 面板一致（基于 Takt 构建）。",
       "categories": [
         "panels"
       ],
@@ -4649,7 +4649,7 @@
         "ref": "refs/tags/adonis0123/sideby/sideby-sessions/0.93.0",
         "path": "mods/orca"
       },
-      "description": "See every Claude Code, Codex, Grok, pi and Antigravity session of all your accounts in one sidebar. Search, read and resume them, ask a question about a running session without interrupting it (Side chat), and click a skill into what you type. Needs the free sideby app.",
+      "description": "在一个侧边栏集中查看所有账号下的 Claude Code、Codex、Grok、pi 与 Antigravity 会话；支持搜索、阅读、恢复会话，旁聊（Side chat）提问不打断运行中的会话，并可一键插入技能（需免费安装 sideby 应用）。",
       "categories": [
         "panels",
         "commands",
@@ -5310,7 +5310,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/ahmetalpat/orca-llm-leaderboard/0.1.0"
       },
-      "description": "Canlı açık-ağırlıklı LLM ve Harness liderlik tablosu; otomatik yerel RAM/VRAM/Metal sığma analizi, 6+1 parametre kademesi ve çoklu-harness MCP sunucusu.",
+      "description": "实时开源权重 LLM 与 Harness 排行榜，支持本地 RAM/VRAM/Metal 自动适配分析、6+1 参数规模分级及多 Harness MCP 服务。",
       "categories": [
         "panels",
         "commands"
@@ -5675,7 +5675,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/aktastarik/tinydroid-orca/0.2.1"
       },
-      "description": "Control a live Tinydroid Android screen, install APKs and capture screenshots in the SiriusAgent sidebar. Requires a local Tinydroid runtime, system image and ADB.",
+      "description": "在 SiriusAgent 侧边栏实时控制 Tinydroid Android 屏幕、安装 APK 并截图（需本地 Tinydroid 运行时、系统镜像和 ADB）。",
       "categories": [
         "panels"
       ],
@@ -6438,7 +6438,7 @@
         "ref": "refs/tags/amano-tooko/dsh-quest/quest/0.1.0",
         "path": "plugins/orca-quest"
       },
-      "description": "Run background jobs with your agent and check their results. Inspect a sanitized snapshot in the Quest sidebar.",
+      "description": "使用你的智能体运行后台任务并查看结果，可在 Quest 侧边栏检查脱敏后的快照。",
       "categories": [
         "panels"
       ],
@@ -6720,7 +6720,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/andiez02dev/ass3m/0.7.0"
       },
-      "description": "See every AI coding task from plan to PR, and which agent needs you. Setup supports macOS.",
+      "description": "查看从规划到 PR 的每项 AI 编程任务，快速定位需要你介入的智能体（支持 macOS 配置）。",
       "categories": [
         "panels",
         "commands",
@@ -6872,7 +6872,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/andrelucasrs/delivery-lens/0.2.4"
       },
-      "description": "Visual review of what a branch delivered: an offline HTML report and Excalidraw diagrams (architecture, file graph, flows), generated in SiriusAgent for any worktree, with an optional narrative written by your agent.",
+      "description": "分支交付内容可视化评审：在 SiriusAgent 中为任意 worktree 生成离线 HTML 报告与 Excalidraw 图表（架构图、文件关系图、流程图），可选由智能体撰写说明。",
       "categories": [
         "panels"
       ],
@@ -6910,7 +6910,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/andrelucasrs/orca-software-factory-plugin/0.2.10"
       },
-      "description": "Software factory panel for SiriusAgent: jobs, stages, artifacts, the visual report, pending decisions and new jobs, run in an SiriusAgent terminal.",
+      "description": "SiriusAgent 软件工厂面板：在 SiriusAgent 终端中运行作业、查看阶段与产物、可视化报告、待决策项并发起新任务。",
       "categories": [
         "panels"
       ],
@@ -6948,7 +6948,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/andriimako/orca-local-engines/1.0.1"
       },
-      "description": "Update the engines behind your local AI models (Ollama, llama.cpp, MLX LM, Splash, llama-swap and LM Studio's) from one panel, and go back when an update is bad. For Macs with Apple silicon.",
+      "description": "在一个面板中更新本地 AI 模型引擎（Ollama、llama.cpp、MLX LM、Splash、llama-swap 与 LM Studio），更新异常时支持一键回退（适用于 Apple Silicon Mac）。",
       "categories": [
         "panels",
         "commands"
@@ -7691,7 +7691,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/answerzhao/orca-plugin-agent-token-usage/0.1.0"
       },
-      "description": "Shows local token usage for Codex, Claude Code, Antigravity, Devin CLI and Pi, read offline from local usage data with no external CLI required. Tokens only; no cost data.",
+      "description": "离线读取本地用量数据，展示 Codex、Claude Code、Antigravity、Devin CLI 和 Pi 的本地 Token 用量；无需外部 CLI，仅统计 Token（不含费用数据）。",
       "categories": [
         "panels",
         "commands"
@@ -8779,7 +8779,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/arigalil/orca-openspec-logbook/0.29.0"
       },
-      "description": "Follow OpenSpec work in SiriusAgent's right sidebar.",
+      "description": "在 SiriusAgent 右侧边栏追踪 OpenSpec 工作进展。",
       "categories": [
         "panels"
       ],
@@ -8876,7 +8876,7 @@
         "url": "https://github.com/aronnaxlin/orca-share-card.git",
         "ref": "v0.2.4"
       },
-      "description": "A port of Lody's share-card experience to SiriusAgent — turn local or paired-server agent conversations into crisp 2x PNG cards.",
+      "description": "SiriusAgent 版 Lody 分享卡片工具：将本地或已配对服务器上的智能体对话生成高清 2 倍图 PNG 卡片。",
       "categories": [
         "panels",
         "integrations"
@@ -9027,7 +9027,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/ashandileo/orca-background-inspector/0.2.0"
       },
-      "description": "See what Claude Code's background workflows, subagents and shell commands are doing in the open chat. Reads local files only and never changes them.",
+      "description": "在当前对话中查看 Claude Code 后台工作流、子智能体及 Shell 命令的运行状态；仅只读本地文件，不会修改任何内容。",
       "categories": [
         "panels",
         "commands"
@@ -9778,7 +9778,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/awish310/orca-circleci/1.3.0"
       },
-      "description": "CircleCI pipelines, approvals and failures in SiriusAgent's sidebar and dashboard.",
+      "description": "在 SiriusAgent 侧边栏与仪表盘中查看 CircleCI 流水线、审批项与失败记录。",
       "categories": [
         "panels",
         "commands"
@@ -9980,7 +9980,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/ayaseenx/orca-reminders/0.3.0"
       },
-      "description": "A simple personal task list with due times and reminders, and a page of notes, each kept in one Markdown file.",
+      "description": "简洁的个人待办清单与笔记页面，支持截止时间与提醒，均保存在单个 Markdown 文件中。",
       "categories": [
         "panels",
         "commands"
@@ -11551,7 +11551,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/benoittravers/orca-model-fallback/0.1.1"
       },
-      "description": "Automatically switches SiriusAgent bots, pinned bot automations, and new local CLI agent launches to a fallback agent, model, or effort level when a 5-hour or weekly usage limit drops below your threshold, then restores when it resets.",
+      "description": "当 5 小时或每周用量额度低于阈值时，自动将 SiriusAgent Bot、固定 Bot 自动化任务及新建本地 CLI 智能体切换至备用智能体、模型或推理强度，额度重置后自动恢复。",
       "categories": [
         "panels",
         "commands"
@@ -12297,7 +12297,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/boundaryml/orca-baml-plugin/0.1.1"
       },
-      "description": "Syntax highlighting and language configuration for BAML (.baml) files.",
+      "description": "为 BAML（.baml）文件提供语法高亮与语言配置支持。",
       "categories": [
         "languages"
       ],
@@ -12446,7 +12446,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/brainy-software/orca-waiting-queue/0.3.0"
       },
-      "description": "Shows every agent session that is waiting for you (questions and permission prompts) in one sidebar panel and a status bar counter, across this Mac and the SiriusAgent servers you have paired.",
+      "description": "在单一侧边栏面板和状态栏计数器中集中展示本机 Mac 及已配对 SiriusAgent 服务器上所有等待你处理的智能体会话（提问与权限审批）。",
       "categories": [
         "panels"
       ],
@@ -13312,7 +13312,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/bybogon/orca-revive/0.6.2"
       },
-      "description": "Save and revive terminal CLI programs, split layouts, named spaces, worktree clones, and exact AI coding agent conversations across reboots and daemon restarts.",
+      "description": "跨重启和守护进程重启保存并恢复终端 CLI 程序、分屏布局、命名空间、worktree 克隆以及精确的 AI 编程智能体对话。",
       "categories": [
         "panels",
         "commands",
@@ -13491,7 +13491,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/caizhidian-ops/orca-hardfire/0.1.3"
       },
-      "description": "Running multiple agents on a Mac? Check memory pressure, swap and CPU in SiriusAgent’s Chinese panel to spot busy apps.",
+      "description": "在 Mac 上同时运行多个智能体时，可在 SiriusAgent 中文面板中查看内存压力、Swap 与 CPU 占用，快速定位高负载应用。",
       "categories": [
         "panels",
         "commands"
@@ -13607,7 +13607,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/calebrussel77/orca-universal-pip/1.4.0"
       },
-      "description": "Picture-in-Picture automatique et persistant pour toutes les vidéos HTML5 entre tes workspaces et onglets SiriusAgent, avec retour rapide vers l'onglet d'origine.",
+      "description": "为所有 HTML5 视频提供跨工作区和标签页的自动持久画中画（PiP）播放，并支持一键返回原标签页。",
       "categories": [
         "commands",
         "integrations",
@@ -13761,7 +13761,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/candle233/parquet-view/0.1.5"
       },
-      "description": "Query data files in a workspace with DuckDB SQL and browse results by page.",
+      "description": "使用 DuckDB SQL 查询工作区中的数据文件，并分页浏览查询结果。",
       "categories": [
         "languages"
       ],
@@ -14275,7 +14275,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/carloss616/swap-accounts/0.4.1"
       },
-      "description": "Opens and resumes Claude and Codex with the right account (cswap and xswap) and shows which one each session uses.",
+      "description": "使用对应账号（cswap 与 xswap）打开和恢复 Claude 与 Codex 会话，并显示每个会话当前使用的账号。",
       "categories": [
         "panels",
         "commands",
@@ -14679,7 +14679,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/cccat8059/orca-plugin-cryptol-syntax/0.1.0"
       },
-      "description": "Syntax highlighting for Cryptol files (.cry).",
+      "description": "为 Cryptol 文件（.cry）提供语法高亮支持。",
       "categories": [
         "languages"
       ],
@@ -14715,7 +14715,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/cccat8059/orca-plugin-hol-syntax/0.1.0"
       },
-      "description": "Syntax highlighting for HOL Light proof files (.ml, .hl), including the terms inside backquotes.",
+      "description": "为 HOL Light 证明文件（.ml、.hl）提供语法高亮支持，包含反引号内的项。",
       "categories": [
         "languages"
       ],
@@ -15379,7 +15379,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/cha2hyun/orca-api-credit-meter/1.1.0"
       },
-      "description": "Track Claude and OpenAI API costs in the SiriusAgent status bar. Click an amount to refresh it, or switch views to see your estimated remaining budget.",
+      "description": "在 SiriusAgent 状态栏追踪 Claude 与 OpenAI API 费用；点击金额即可刷新，或切换视图查看预估剩余额度。",
       "categories": [
         "panels",
         "commands"
@@ -15440,7 +15440,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/cha2hyun/orca-pc-monitor/1.2.0"
       },
-      "description": "Monitor CPU, GPU and RAM usage in the SiriusAgent status bar. See your local computer and a remote Windows PC over SSH, side by side or separately.",
+      "description": "在 SiriusAgent 状态栏监控 CPU、GPU 与内存占用，可并排或分别查看本机与通过 SSH 连接的远程 Windows PC 状态。",
       "categories": [
         "panels",
         "commands"
@@ -15517,7 +15517,7 @@
         "ref": "refs/tags/chaindead/omp-orca/omp-orca/0.0.4",
         "path": "plugin"
       },
-      "description": "Automatically installs and updates the omp-SiriusAgent npm extension for local Oh My Pi. Delegate work in SiriusAgent with read and write via SiriusAgent://.",
+      "description": "为本地 Oh My Pi 自动安装并更新配套 npm 扩展，支持通过 SiriusAgent:// 协议在 SiriusAgent 中读写并委派工作。",
       "categories": [
         "commands"
       ],
@@ -15848,7 +15848,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/charlestaiy/orca-context/0.2.1"
       },
-      "description": "Multi-agent context window meter, timeline forensics, and fleet observability for SiriusAgent across Antigravity, Codex, DSH V4, and Claude Code.",
+      "description": "面向 SiriusAgent 的多智能体上下文窗口仪表、时间线取证与集群可观测性工具，支持 Antigravity、Codex、DSH V4 和 Claude Code。",
       "categories": [
         "panels",
         "commands",
@@ -15939,7 +15939,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/charlestaiy/orca-session-atlas/0.2.0"
       },
-      "description": "Cross-agent workbench for SiriusAgent session topology, folder-level handoff inheritance, safe backup deletion, and instant SWR SVG analytics.",
+      "description": "跨智能体 SiriusAgent 会话拓扑工作台，支持文件夹级交接继承、安全备份删除及即时 SWR SVG 分析图表。",
       "categories": [
         "panels",
         "commands",
@@ -16087,7 +16087,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/chenleshu/farlantern-model-control/0.12.0"
       },
-      "description": "Monitor AI model engines across machines, view account usage, and set up signed control on supported hosts.",
+      "description": "跨机器监控 AI 模型引擎状态、查看账号用量，并在受支持主机上配置签名控制。",
       "categories": [
         "panels"
       ],
@@ -16562,7 +16562,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/chocolzs/y-orac-self-host-relay-plugin/1.1.1"
       },
-      "description": "Yet Another Self Host Relay lets you pair SiriusAgent Mobile or another desktop through your own relay. Create QR codes and pairing links, view connected devices and revoke access from the sidebar.",
+      "description": "通过自建中继将 SiriusAgent 移动端或其他桌面端配对连接，支持在侧边栏生成二维码与配对链接、查看已连接设备及撤销访问权限。",
       "categories": [
         "panels",
         "commands"
@@ -17763,7 +17763,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/coldfire-x/orca-agent-calendar/0.5.0"
       },
-      "description": "One calendar for you, your agents and your bots. They add their plans, highlight important days, and ask before moving yours.",
+      "description": "为你、智能体和 Bot 打造的共享日历：它们可添加计划、标注重要日期，并在调整你的日程前先征求确认。",
       "categories": [
         "panels",
         "commands"
@@ -19053,7 +19053,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/curlh/sharedimages/0.1.0"
       },
-      "description": "Every picture sent in the bot or group chat in view, newest first.",
+      "description": "按时间倒序集中浏览 Bot 或群聊中发送的所有图片。",
       "categories": [
         "panels",
         "integrations"
@@ -19654,7 +19654,7 @@
         "ref": "refs/tags/davidabou/charmed-icons-browser-extension/charmed-icons/0.1.0",
         "path": "orca"
       },
-      "description": "Charmed Icons for SiriusAgent's files and folders, in four variants: Base, Light, Soft and Warm. Unofficial port of littensy's VS Code theme.",
+      "description": "为 SiriusAgent 文件与文件夹提供 Charmed Icons 图标主题，包含 Base、Light、Soft 和 Warm 四种风格（littensy VS Code 主题非官方移植版）。",
       "categories": [
         "icons"
       ],
@@ -21122,7 +21122,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/dengtongcai/orca-livebar/1.0.0"
       },
-      "description": "A living macOS notch bar for SiriusAgent: 0Hz idle tracking, 120fps obsidian-glass morphing, hover quick-peek, single-click jump, and SiriusAgent read-sync. Based on Leo-Ni88/SiriusAgent-island (MIT).",
+      "description": "面向 SiriusAgent 的 macOS 灵动刘海栏：0Hz 静默追踪、120fps 黑曜石玻璃形变动画、悬停速览、单击跳转及 SiriusAgent 阅读同步（基于 Leo-Ni88/SiriusAgent-island，MIT 协议）。",
       "categories": [
         "commands",
         "integrations"
@@ -21307,7 +21307,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/denszh/colab-monitor/2.1.1"
       },
-      "description": "Google Colab GPU/TPU & compute-unit workstation for SiriusAgent: smart fallback GPU launch, polite GPU waitlist with auto-release, one-click browser/SSH/Agent handoff, idle-burn alerts, 24h availability heatmap, and 90-day FIFO expiration countdown.",
+      "description": "SiriusAgent 下的 Google Colab GPU/TPU 与计算单元工作台：智能回退启动 GPU、礼貌排队与自动释放、一键浏览器/SSH/智能体接力、空闲消耗告警、24 小时可用性热力图及 90 天先入先出到期倒计时。",
       "categories": [
         "panels",
         "commands"
@@ -22041,7 +22041,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/ditikrushna/worktree-ports/0.1.2"
       },
-      "description": "See which local port belongs to which worktree, and open that preview.",
+      "description": "查看每个本地端口分别属于哪个 worktree，并一键打开对应预览。",
       "categories": [
         "panels",
         "commands"
@@ -22401,7 +22401,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/domuk-k/orca-workflow/0.1.3"
       },
-      "description": "Run agents in parallel, track each step and resume interrupted workflows. Includes three examples. macOS only. Runs with your user permissions.",
+      "description": "并行运行智能体、追踪每个步骤并恢复中断的工作流（内置 3 个示例，仅限 macOS，以当前用户权限运行）。",
       "categories": [
         "panels"
       ],
@@ -22885,7 +22885,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/draftvm/orca-plugin/0.1.0"
       },
-      "description": "Attach a DraftVM cloud iOS Simulator or Android device to each worktree, tunnel Metro and your local backends to it, and take control in the browser.",
+      "description": "为每个 worktree 绑定 DraftVM 云端 iOS 模拟器或 Android 设备，将 Metro 与本地后端隧道映射至设备并在浏览器中直接操控。",
       "categories": [
         "panels"
       ],
@@ -23022,7 +23022,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/drorpic/tasks-for-monday/1.0.0"
       },
-      "description": "Your monday.com tasks in SiriusAgent's sidebar, from the boards you pick. See what is due, change a status, add a task, or send one to an agent. Unofficial.",
+      "description": "在 SiriusAgent 侧边栏接入所选 monday.com 看板任务：查看截止日期、修改状态、添加任务或将任务发送给智能体（非官方插件）。",
       "categories": [
         "panels"
       ],
@@ -26371,7 +26371,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/fancylk/orca-gitea-review/1.0.0"
       },
-      "description": "Browse and review Gitea pull requests in SiriusAgent: file tree, per-file diff, viewed tracking and a confirmed merge.",
+      "description": "在 SiriusAgent 中浏览与评审 Gitea Pull Request：查看文件树、单文件 Diff、已读状态追踪及确认合并。",
       "categories": [
         "panels"
       ],
@@ -27126,7 +27126,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/filipemarruda/orca-cofre/0.2.0"
       },
-      "description": "An agent asks for a secret, on this computer, in WSL or on a paired SiriusAgent server. You see the exact command, type the value here and release it. The agent only gets masked output.",
+      "description": "当本机、WSL 或已配对 SiriusAgent 服务器上的智能体请求密钥时，可先查看精确命令再输入密钥值并放行，智能体仅能看到脱敏输出。",
       "categories": [
         "panels",
         "commands"
@@ -27333,7 +27333,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/fishball0703/orca-ui-diff/1.2.1"
       },
-      "description": "See what changed in your UI.",
+      "description": "直观查看用户界面（UI）发生了哪些变化。",
       "categories": [
         "panels",
         "integrations"
@@ -27378,7 +27378,7 @@
         "ref": "refs/tags/fishkiller111/orca-skyglide/skyglide/0.9.2",
         "path": "plugin"
       },
-      "description": "Native macOS Computer Use powered by a clean-room Rust AXObserver daemon, dual-track background multi-lane CUA, Skydive Aurora Liquid Glass window glow & optical pointer, full-duplex Live Voice Floating Island (OpenAI GPT-Live/Realtime, Gemini Live, Qwen-Omni & local Whisper/Qwen3-ASR), and universa",
+      "description": "原生 macOS Computer Use 扩展：基于纯净 Rust AXObserver 守护进程、双轨后台多通道 CUA、Skydive 极光液态玻璃窗口光效与光学指针，并集成全双工实时语音浮岛（支持 OpenAI GPT-Live/Realtime、Gemini Live、Qwen-Omni 及本地 Whisper/Qwen3-ASR）。",
       "categories": [
         "panels",
         "commands"
@@ -27534,7 +27534,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/flock-community/orca-spyhop/1.0.0"
       },
-      "description": "Rise above the diff: a zoomable map of a GitLab merge request or GitHub pull request in one of your SiriusAgent Git workspaces, with layers, symbols, imports, change-kind tags and side-by-side diffs, and (alpha) a Flow graph of the changed functions' call chains. Write review comments as drafts (GitLab dra",
+      "description": "超越传统 Diff 的全景评审工具：为 SiriusAgent Git 工作区中的 GitLab MR 或 GitHub PR 生成可缩放代码地图，支持分层视图、符号与导入、变更类型标签、并排 Diff、函数调用链流图（Alpha）及草稿评审批注。",
       "categories": [
         "panels",
         "commands"
@@ -28204,7 +28204,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/frantzjupiter/orca-jobs-panel/0.10.8"
       },
-      "description": "Watch the background jobs and long-running commands your coding agents start: builds, tests and logs, with live progress, time left and the reason for a failure. Also shows agent usage against the usage limits of Claude, Codex, Gemini and other plans.",
+      "description": "监控编程智能体启动的后台作业与长耗时命令（构建、测试与日志），实时展示进度、剩余时间及失败原因，并对比 Claude、Codex、Gemini 等套餐的用量限额。",
       "categories": [
         "panels",
         "commands"
@@ -28851,7 +28851,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/gasparhabif/todoist-for-orca/0.5.1"
       },
-      "description": "Manage Todoist tasks in the right sidebar. Add dates and priorities as you type, drag tasks into order, and use shortcuts to reschedule them.",
+      "description": "在右侧边栏管理 Todoist 任务：输入时快速添加日期与优先级、拖拽排序，并使用快捷键重新安排日程。",
       "categories": [
         "panels",
         "commands"
@@ -29650,7 +29650,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/gilbertzzzzz/orca-summary-card/2026.1229.6"
       },
-      "description": "Compact SiriusAgent sidebar card and status bar aggregating workspace repos, thread tree and tasks, linked issues and PRs, context window, AI provider quotas, and host vitals.",
+      "description": "紧凑的 SiriusAgent 侧边栏卡片与状态栏组件，汇总工作区仓库、会话树与任务、关联 Issue/PR、上下文窗口、AI 服务商配额及主机运行指标。",
       "categories": [
         "panels",
         "commands",
@@ -30042,7 +30042,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/gokul-kulkarni/aidlc-mod/0.2.1"
       },
-      "description": "Unofficial AWS AI-DLC viewer: stages, files and when it is waiting on you, in every local workspace. Workspace write access is used only to switch workspace and open files.",
+      "description": "非官方 AWS AI-DLC 查看器：在每个本地工作区展示流程阶段、文件及等待你处理的状态；工作区写入权限仅用于切换工作区和打开文件。",
       "categories": [
         "panels"
       ],
@@ -30247,7 +30247,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/gomez5757/orca-plugin-browsen-visor/1.1.2"
       },
-      "description": "Streams live Chrome, Brave, and other Chromium tabs connected to Browsen inside SiriusAgent's sidebar, with optional mouse and keyboard control.",
+      "description": "在 SiriusAgent 侧边栏实时推流已连接 Browsen 的 Chrome、Brave 等 Chromium 标签页画面，并支持可选的鼠标和键盘控制。",
       "categories": [
         "panels",
         "commands"
@@ -30288,7 +30288,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/gomez5757/orca-plugin-clear-visible/1.1.2"
       },
-      "description": "Experimental opt-in patcher that optionally modifies SiriusAgent renderer files only when enabled by the user, keeping chat messages visible above the Context cleared divider after /clear. Disabled by default; includes SHA-256 verified backups and one-click revert.",
+      "description": "实验性可选补丁：仅在用户启用后修改 SiriusAgent 渲染层文件，使执行 /clear 后上方历史聊天消息继续保留在“上下文已清除”分隔线之上；默认禁用，内置 SHA-256 校验备份与一键还原。",
       "categories": [
         "commands"
       ],
@@ -30333,7 +30333,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/gomez5757/orca-plugin-documentos/1.1.2"
       },
-      "description": "Open and view multiple PDF documents side-by-side as tabs directly in SiriusAgent's right sidebar. No external dependencies required.",
+      "description": "直接在 SiriusAgent 右侧边栏以标签页形式并排打开和阅读多个 PDF 文档，无需任何外部依赖。",
       "categories": [
         "panels"
       ],
@@ -30365,7 +30365,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/gomez5757/orca-plugin-orden-workspaces/1.1.3"
       },
-      "description": "Automatically sorts your workspaces in the left sidebar by agent state: unread finished replies and permission requests at the top, active agents in the middle, and idle or read workspaces at the bottom.",
+      "description": "按智能体状态自动排序左侧边栏工作区：未读已完成回复和权限请求置顶、运行中智能体居中、空闲或已读工作区置底。",
       "categories": [
         "commands",
         "integrations"
@@ -30424,7 +30424,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/gomez5757/orca-plugin-razonamiento/1.1.2"
       },
-      "description": "Read-only viewer for live agent reasoning, session context, and weekly usage pace in SiriusAgent's right sidebar.",
+      "description": "在 SiriusAgent 右侧边栏以只读方式实时查看智能体推理过程、会话上下文与每周用量节奏。",
       "categories": [
         "panels"
       ],
@@ -30464,7 +30464,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/gomez5757/orca-plugin-reinicios/2.1.2"
       },
-      "description": "Shows Codex, Claude, and Antigravity rate limits and projected run-out times at the current pace. Read-only; redeem resets from SiriusAgent's status bar.",
+      "description": "展示 Codex、Claude 与 Antigravity 的速率限制及按当前消耗速度预计的耗尽时间；只读展示，可通过 SiriusAgent 状态栏执行重置兑换。",
       "categories": [
         "panels"
       ],
@@ -30500,7 +30500,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/gomez5757/orca-plugin-relevo-cuota/1.1.1"
       },
-      "description": "Monitors AI provider quota usage and prepares a one-click handoff message to switch active chats to a fallback provider before you hit a rate limit.",
+      "description": "监控 AI 服务商配额使用情况，在触及速率限制前一键生成交接消息，将当前对话平滑切换至备用服务商。",
       "categories": [
         "panels",
         "commands"
@@ -30550,7 +30550,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/gomez5757/orca-plugin-subagentes/1.1.3"
       },
-      "description": "Live right-sidebar viewer and controller for native subagents, orchestration workers, and background commands in SiriusAgent.",
+      "description": "在 SiriusAgent 右侧边栏实时查看并控制原生子智能体、编排工作者（Worker）及后台命令。",
       "categories": [
         "panels"
       ],
@@ -30590,7 +30590,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/gomez5757/orca-plugin-tablero/1.1.2"
       },
-      "description": "Local SQLite task board in SiriusAgent's right sidebar with areas, statuses, filtering, and notes per task.",
+      "description": "基于本地 SQLite 的 SiriusAgent 右侧边栏任务看板，支持按区域和状态筛选，并可为每个任务添加笔记。",
       "categories": [
         "panels"
       ],
@@ -30625,7 +30625,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/gomez5757/orca-plugin-visor-lateral/1.1.2"
       },
-      "description": "Optional experimental patch that opens editor files and diffs inside SiriusAgent's right sidebar instead of creating a center split.",
+      "description": "可选实验性补丁：在 SiriusAgent 右侧边栏直接打开编辑器文件与 Diff，而不在中央区域创建分栏。",
       "categories": [
         "commands"
       ],
@@ -34318,7 +34318,7 @@
         "ref": "refs/tags/humanmaxai/token-galaxy/token-galaxy/0.6.0",
         "path": "orca-token-galaxy"
       },
-      "description": "Shows daily token usage per model from the Claude Code, Codex and DeepSeek Harness records on the computer running SiriusAgent. Runs a background program with your user account's access; it is written to only read usage records and makes no network requests.",
+      "description": "读取运行 SiriusAgent 的电脑上 Claude Code、Codex 与 DeepSeek Harness 的每日各模型 Token 用量记录；后台程序以当前用户权限仅只读用量数据，不发起任何网络请求。",
       "categories": [
         "panels"
       ],
@@ -35301,7 +35301,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/iceq-jo/isles-orca/1.0.0"
       },
-      "description": "Every project and agent on one endless map. Zoom out to see who is working and who needs you, zoom in to read the chat and reply.",
+      "description": "将所有项目和智能体呈现在同一张无尽画布上：缩小总览谁在工作、谁需要你，放大即可直接阅读对话并回复。",
       "categories": [
         "panels",
         "integrations"
@@ -35451,7 +35451,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/icodelifee/agent-deck-plus/0.14.1"
       },
-      "description": "See what your bots and agents are doing, what waits on you, and how many tokens they use. Reply to a chat, answer a Claude prompt in a terminal, snooze a waiting card, or ask a bot to close or cancel an item. It sends only what you press Send or an option for.",
+      "description": "查看 Bot 与智能体的运行状态、待处理事项及 Token 消耗；支持直接回复对话、在终端中响应 Claude 提示、延后提醒或让 Bot 关闭/取消任务，仅在你点击发送或选择操作时才会提交。",
       "categories": [
         "panels",
         "integrations"
@@ -37382,7 +37382,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/izzyjs/orca-edge-volar/0.6.5"
       },
-      "description": "Edge templates with TypeScript in SiriusAgent: syntax highlighting, language configuration, and live Volar diagnostics.",
+      "description": "在 SiriusAgent 中为含 TypeScript 的 Edge 模板提供语法高亮、语言配置与实时 Volar 诊断。",
       "categories": [
         "panels",
         "commands",
@@ -37502,7 +37502,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/j-nack/orca-watches/0.15.0"
       },
-      "description": "Your agent waits for an email reply, a review or a file change without using AI. Watches checks every few minutes and wakes the SiriusAgent chat when something changes. Adds a background job when you ask.",
+      "description": "无需消耗 AI 即可让智能体等待邮件回复、评审或文件变更：每隔数分钟自动轮询，检测到变化时立即唤醒 SiriusAgent 对话，并按你的指令添加后台任务。",
       "categories": [
         "panels",
         "commands"
@@ -37828,7 +37828,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/jamartif/orca-openspec-egm/0.1.0"
       },
-      "description": "Draft OpenSpec changes with a visible agent, review the plan with isolated Goldfish reviewers, approve it, implement it and archive it.",
+      "description": "通过可见智能体起草 OpenSpec 变更方案，由隔离的 Goldfish 评审员审查计划后进行审批、实现并归档。",
       "categories": [
         "panels",
         "integrations"
@@ -38280,7 +38280,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/janvier-s/easy-icons-orca/1.1.0"
       },
-      "description": "Crisp, colorful file and folder icons for everyday projects and AI coding files.",
+      "description": "清晰多彩的文件与文件夹图标主题，覆盖日常开发项目与 AI 编程常用文件。",
       "categories": [
         "icons"
       ],
@@ -38312,7 +38312,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/janvier-s/easy-icons-extra-orca/1.0.0"
       },
-      "description": "The Easy Icons set with wider file type coverage, including niche and modern languages.",
+      "description": "Easy Icons 的扩展版本，覆盖更广泛的文件类型，包括各类小众与新兴编程语言。",
       "categories": [
         "icons"
       ],
@@ -38571,7 +38571,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/jaxwang1991/orca-model-switch/1.1.0"
       },
-      "description": "Manage per-bot and per-task primary & fallback worker model policies across SiriusAgent providers, with zero-intrusion MCP lookup and per-task quota failover.",
+      "description": "跨 SiriusAgent 服务商管理每个 Bot 与任务的主用及备用 Worker 模型策略，支持零侵入 MCP 查询与按任务配额故障转移。",
       "categories": [
         "panels",
         "commands"
@@ -38681,7 +38681,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/jaylooloomi/orca-cloud-tasks/1.4.3"
       },
-      "description": "Unofficial. Send tasks to the Codex, Claude and Antigravity cloud agents from SiriusAgent and follow them in one panel.",
+      "description": "非官方插件：从 SiriusAgent 向 Codex、Claude 和 Antigravity 云端智能体派发任务，并在同一面板追踪进度。",
       "categories": [
         "panels",
         "commands"
@@ -38965,7 +38965,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/jeffli2002/agent-team-coordinator/0.2.1"
       },
-      "description": "Set up a non-overlapping AI team in SiriusAgent in 4 steps: scan installed agents, scaffold shared AGENTS.md, MEMORY.md, handoffs/ and SOUL.md drafts, launch native Create-bot cards, and verify deliverables with 17 local MCP tools.",
+      "description": "4 步在 SiriusAgent 中搭建职责不重叠的 AI 团队：扫描已安装智能体、生成共享 AGENTS.md/MEMORY.md/handoffs/ 与 SOUL.md 草稿、启动原生创建 Bot 卡片，并通过 17 个本地 MCP 工具验证交付物。",
       "categories": [
         "panels"
       ],
@@ -39189,7 +39189,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/jhonatanmedeiros/agent-tavern/0.30.0"
       },
-      "description": "All your agents as adventurers in a guild tavern: live status, what they are doing, and a diary of each one.",
+      "description": "将所有智能体化身公会酒馆中的冒险者，实时呈现它们的状态、正在执行的任务及各自的日志。",
       "categories": [
         "panels",
         "commands",
@@ -39488,7 +39488,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/jibeoy/mission-board/0.2.3"
       },
-      "description": "Full-width mission board and multi-repo worktree lifecycle manager for SiriusAgent: native Jira sync, editable local Markdown notes & prompts, agent session tracking, and park/resume handoffs.",
+      "description": "面向 SiriusAgent 的全宽任务看板与多仓库 worktree 生命周期管理器，支持原生 Jira 同步、可编辑本地 Markdown 笔记与提示词、智能体会话追踪及挂起/恢复交接。",
       "categories": [
         "panels",
         "commands",
@@ -39626,7 +39626,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/jimmyshiau/bot-cards/0.6.8"
       },
-      "description": "One card per bot, with the work items and workers that belong to each of its chats drawn inside it.",
+      "description": "每个 Bot 对应一张卡片，集中展示其各对话所属的工作项与 Worker 状态。",
       "categories": [
         "panels",
         "commands",
@@ -39809,7 +39809,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/jiuchan/orca-polycove/1.1.1"
       },
-      "description": "Local-first SiriusAgent translation & language-learning plugin: ZH⇄EN/ES/JA via Ollama or APIs, loopback IndexTTS 2.5 voice cloning, flashcards, Anki CSV & OneDrive/Drive backup (macOS/Windows/Linux, 0 deps, no debug port).",
+      "description": "本地优先的 SiriusAgent 翻译与语言学习插件：支持通过 Ollama 或 API 进行中英/西/日互译、回环 IndexTTS 2.5 语音克隆、抽认卡、Anki CSV 导出及 OneDrive/Drive 备份（跨 macOS/Windows/Linux，零依赖，无需调试端口）。",
       "categories": [
         "panels"
       ],
@@ -41631,7 +41631,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/juanvillasanteg/fleetstats/0.3.0"
       },
-      "description": "System monitor for this computer and every host in SiriusAgent: CPU, memory, GPU, temperatures, power, network, disks, battery and processes, with up to six hours of history.",
+      "description": "本机及 SiriusAgent 集群所有主机的系统监控面板：展示 CPU、内存、GPU、温度、功耗、网络、磁盘、电池与进程状态，并保留最长 6 小时历史曲线。",
       "categories": [
         "panels",
         "commands"
@@ -41681,7 +41681,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/jungang11/pm-mode-public/0.11.0"
       },
-      "description": "픽셀 사무실에서 AI 팀의 역할과 업무를 배정하고, 한도와 검증 결과를 확인하는 개발 PM 도구입니다. 현재 채팅 모델을 유지합니다.",
+      "description": "在像素风办公室中分配 AI 团队角色与任务，并查看配额限制与验收结果的研发 PM 工具，保持当前对话模型不变。",
       "categories": [
         "panels"
       ],
@@ -41977,7 +41977,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/kaigregliu/orca-plugin-token-usage/0.1.7"
       },
-      "description": "Track AI coding agent token usage and estimated cost across Antigravity, Codex, Kimi CLI / Code, Claude Code, Grok Build (Cursor), OpenCode, GLM / ZCode, Hermes Agent, MiniMax Code, MiMo Code, Gemini CLI, DeepSeek Harness, Cline, Roo Code, Kilo Code, Pi / OMP, WSL, and peer SiriusAgent machines.",
+      "description": "跨 Antigravity、Codex、Kimi CLI/Code、Claude Code、Grok Build (Cursor)、OpenCode、GLM/ZCode、Hermes Agent、MiniMax Code、MiMo Code、Gemini CLI、DeepSeek Harness、Cline、Roo Code、Kilo Code、Pi/OMP、WSL 及对等 SiriusAgent 主机追踪 AI 编程智能体的 Token 用量与估算费用。",
       "categories": [
         "panels",
         "commands",
@@ -42401,7 +42401,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/katsuotz/pod-control/1.1.0"
       },
-      "description": "Multi-repo Git source control in a VS Code-style sidebar. Review code and image diffs, stage individual lines, resolve merge conflicts, and search commit history.",
+      "description": "VS Code 风格侧边栏多仓库 Git 版本控制：查看代码与图片 Diff、逐行暂存、解决合并冲突并检索提交历史。",
       "categories": [
         "panels",
         "commands"
@@ -42748,7 +42748,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/kelvicthrust/agent-productivity-hq/1.10.2"
       },
-      "description": "See which coding agents need your input, track token usage and review merged GitHub pull requests across this Mac and paired hosts. A verified viewer on your Tailscale account can automatically gain full dashboard access.",
+      "description": "查看本机 Mac 与已配对主机上哪些编程智能体需要你输入、追踪 Token 用量并评审已合并的 GitHub PR；同一 Tailscale 账号下的已验证查看者可自动获得完整仪表盘访问权限。",
       "categories": [
         "panels"
       ],
@@ -42920,7 +42920,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/kevennod9511/agent-panorama/0.1.0"
       },
-      "description": "Multi-agent panorama console for SiriusAgent: 3-tab quick-action sidebar, infinite 3-page canvas for project sessions, Bot-to-Bot delegation trees, and red-line guarded worktree cleanup (local & paired server).",
+      "description": "SiriusAgent 多智能体全景控制台：三标签快捷侧边栏、3 页无限画布展示项目会话、Bot 间委派关系树，以及带红线防护的本地/远程 worktree 清理工具。",
       "categories": [
         "panels",
         "commands",
@@ -42975,7 +42975,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/kevennod9511/hermes-pilot/0.1.0"
       },
-      "description": "Calm, zero-noise Hermes gateway and cron schedule cockpit for SiriusAgent: status bar pill, 3-tab sidebar & full-screen view, multi-profile cron monitoring, two-step manual run, and safe scheduled-task launch.",
+      "description": "安静无干扰的 SiriusAgent Hermes 网关与定时任务驾驶舱：提供状态栏胶囊、三标签侧边栏与全屏视图、多配置定时监控、两步确认手动执行及安全定时任务启动。",
       "categories": [
         "panels",
         "commands",
@@ -43331,7 +43331,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/kissfeng/git-workbench/0.11.2"
       },
-      "description": "Local and multi-host Git workbench in SiriusAgent's right sidebar: discover repositories across local folders and paired SiriusAgent hosts, review diffs, stage hunks or lines, and manage commits, branches, stashes, conflicts, and worktrees.",
+      "description": "SiriusAgent 右侧边栏本地及多主机 Git 工作台：自动发现本地与已配对主机仓库，查看 Diff、按区块或按行暂存，并管理提交、分支、贮藏、冲突与 worktree。",
       "categories": [
         "panels",
         "integrations"
@@ -43742,7 +43742,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/kojun233/orca-bot-task-graph/1.0.0"
       },
-      "description": "100% local, read-only full-canvas 3-column Bot task topology for SiriusAgent. Visualize all Bots, in-place multi-chain expansion, grouped multi-step Workers, compact Q&A pills, cross-bot collaboration arcs, and multi-facet composite filtering.",
+      "description": "100% 本地只读的 SiriusAgent 全画布三栏 Bot 任务拓扑图：可视化全部 Bot、原位多链展开、分组多步 Worker、紧凑问答胶囊、跨 Bot 协作连线及多维度复合筛选。",
       "categories": [
         "commands",
         "integrations",
@@ -43909,7 +43909,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/kukukakiki/orca-activity-trace/1.0.2"
       },
-      "description": "Live, local agent activity with folding, change summaries and approval indicators.",
+      "description": "本地智能体实时活动追踪面板，支持折叠详情、变更摘要与审批状态指示。",
       "categories": [
         "panels",
         "commands",
@@ -44558,7 +44558,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/lazarus-glhf/orca-notify-bridge/0.15.0"
       },
-      "description": "Get SiriusAgent agent notifications on your phone or in team chat through one HTTPS service you choose. Supports Apprise, Feishu cards, Discord, Slack, WeCom and custom JSON. Some features require Windows.",
+      "description": "通过自选 HTTPS 服务将 SiriusAgent 智能体通知推送至手机或团队聊天，支持 Apprise、飞书卡片、Discord、Slack、企业微信及自定义 JSON（部分功能需 Windows）。",
       "categories": [
         "panels",
         "commands",
@@ -45390,7 +45390,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/lezmox/status-bar-patcher/1.2.1"
       },
-      "description": "Know if your AI usage will last until it resets. Adds a pace line to SiriusAgent's own usage bars and colours them green, yellow or red by pace. Unofficial, Windows only: it edits SiriusAgent's installed files, saves the originals, and undoes it with one button.",
+      "description": "判断 AI 用量是否足够撑到下次重置：为 SiriusAgent 用量条添加消耗速率参考线，并按速率渲染绿/黄/红预警。非官方插件（仅限 Windows）：会修改 SiriusAgent 安装文件，支持自动备份原文件与一键还原。",
       "categories": [
         "panels"
       ],
@@ -46685,7 +46685,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/liujungh/orca-project-memory/1.2.9"
       },
-      "description": "Zero-MCP long-term memory for SiriusAgent: Claude-style Markdown index, Codex-style offline consolidation, realtime debounce triggers, scheduled existing-memory audit, project/Bot chat capture, keyword search, Dry-Run review, Git diff rollback and exact token usage.",
+      "description": "零 MCP 的 SiriusAgent 长期记忆插件：提供 Claude 风格 Markdown 索引、Codex 风格离线整理、实时防抖触发、定期记忆审计、项目/Bot 对话捕获、关键词检索、Dry-Run 预览、Git Diff 回滚及精确 Token 统计。",
       "categories": [
         "panels",
         "commands",
@@ -47049,7 +47049,7 @@
         "url": "https://github.com/ljq2731/orca-token-rate-monitor.git",
         "ref": "v1.0.1"
       },
-      "description": "Display per-conversation token generation speed (tok/s) in SiriusAgent's bottom status bar, with a companion panel for all conversations.",
+      "description": "在 SiriusAgent 底部状态栏显示当前对话的 Token 生成速度（tok/s），并提供可查看所有对话的配套面板。",
       "categories": [
         "panels",
         "commands",
@@ -47512,7 +47512,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/lrlr-studio/bot-control/1.3.0"
       },
-      "description": "See your SiriusAgent bots on a live map or in a grouped list on macOS. Find active chats and workers, answer decisions, and compare agent limits and usage over time. Unofficial.",
+      "description": "在 macOS 上通过实时地图或分组列表查看 SiriusAgent Bot，快速定位活跃对话与 Worker、处理待决策项，并对比智能体限额与历史用量（非官方插件）。",
       "categories": [
         "panels",
         "commands",
@@ -47648,7 +47648,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/lucas-caribe/flow-review/0.2.2"
       },
-      "description": "Review code by the flows it changes, not file by file. An agent maps your diff to flow charts, and each step opens the code behind it.",
+      "description": "按变更业务流程而非逐文件评审代码：由智能体将 Diff 映射为流程图，点击每个步骤即可打开对应源码。",
       "categories": [
         "panels",
         "integrations"
@@ -48577,7 +48577,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/marcioapm/lux-orca/0.1.2"
       },
-      "description": "Run SiriusAgent workspaces in isolated containers on lux.",
+      "description": "在 lux 提供的隔离容器中运行 SiriusAgent 工作区。",
       "categories": [
         "vm-recipes"
       ],
@@ -50029,7 +50029,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/mderk/orca-codex-dictation/0.4.0"
       },
-      "description": "Use SiriusAgent Voice with your Codex ChatGPT login on macOS. Runs a local transcription adapter and sends recordings to ChatGPT.",
+      "description": "在 macOS 上通过 Codex ChatGPT 登录使用 SiriusAgent 语音听写：运行本地转写适配器并将录音发送至 ChatGPT。",
       "categories": [
         "commands"
       ],
@@ -50326,7 +50326,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/merlin2105/agent-usage/1.0.0"
       },
-      "description": "Limits, reset times and balances of every agent set up in SiriusAgent, plus CPU and memory of this computer, in one sidebar panel. Linux only for now. English and German.",
+      "description": "在单一侧边栏面板中查看 SiriusAgent 内已配置各智能体的限额、重置时间与余额，以及本机 CPU 和内存占用（目前仅支持 Linux，提供英文和德文界面）。",
       "categories": [
         "panels",
         "commands"
@@ -50507,7 +50507,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/mfjramirezf/orca-hilo/0.11.0"
       },
-      "description": "Never lose the thread of a Claude chat: the goal, where it stands, what it needs from you and the path so far, always in view. Claude keeps it current. In 11 languages.",
+      "description": "始终掌握 Claude 对话脉络：目标、当前进度、待你确认事项与已有路径一目了然，由 Claude 实时更新（支持 11 种语言）。",
       "categories": [
         "panels",
         "commands",
@@ -50553,7 +50553,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/mfjramirezf/orca-loose-ends/0.13.1"
       },
-      "description": "Spots the workspaces you left hanging: after a day without activity they show up in the status bar and a panel, one click from being picked up again. In 11 languages.",
+      "description": "自动识别被搁置的工作区：超过一天无活动的工作区将出现在状态栏与面板中，一键即可无缝续接（支持 11 种语言）。",
       "categories": [
         "panels",
         "commands"
@@ -50944,7 +50944,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/mihirkohli-hash/worktree-git-status/0.1.3"
       },
-      "description": "The current chat's worktree as a GitHub pull request: merge box, checks, review threads, chats, changed files with diffs, stage, commit, push and history.",
+      "description": "以 GitHub Pull Request 视图呈现当前对话的 worktree：包含合并框、检查状态、评审讨论、对话、文件 Diff、暂存、提交、推送与历史记录。",
       "categories": [
         "panels",
         "commands",
@@ -51427,7 +51427,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/mmexploit/factory-orca-plugin/0.1.1"
       },
-      "description": "A board where you describe work, your own agents build it, and you approve each step. Alone, or with your team on one board.",
+      "description": "协作开发看板：你只需描述任务，由你的智能体负责构建并由你逐步审批；支持个人或团队共用同一看板。",
       "categories": [
         "commands"
       ],
@@ -51527,7 +51527,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/moddsi/local-servers/1.0.0"
       },
-      "description": "See which local servers are running and which project each one belongs to. Open them, stop them, or start the ones that are off. macOS and Linux.",
+      "description": "查看正在运行的本地服务及其所属项目，支持一键打开、停止或启动已关闭的服务（支持 macOS 和 Linux）。",
       "categories": [
         "panels"
       ],
@@ -51562,7 +51562,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/moddsi/the-maktab/1.0.1"
       },
-      "description": "Your agents and bots as little people in an isometric office. Watch them code, chat with them, hand them tasks, get them talking to each other, build them rooms and spawn more. Uses the SiriusAgent command to do so.",
+      "description": "将你的智能体与 Bot 化身为等距视角办公室中的角色：观看它们写代码、与它们对话、派发任务、让它们互相协作、扩建房间并生成更多成员（通过 SiriusAgent 命令驱动）。",
       "categories": [
         "panels"
       ],
@@ -52125,7 +52125,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/mr-blithe/orca-opencode-plugin/0.3.1"
       },
-      "description": "Track OpenCode generation speed, model usage, tokens and cost per response or model call in the SiriusAgent sidebar.",
+      "description": "在 SiriusAgent 侧边栏追踪每次回复或模型调用的 OpenCode 生成速度、模型用量、Token 数与费用。",
       "categories": [
         "panels"
       ],
@@ -52417,7 +52417,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/mubeda/orca-ollama-manager/0.3.1"
       },
-      "description": "Manage Ollama on this computer and on other servers: models, downloads and what is in memory.",
+      "description": "管理本机及其他服务器上的 Ollama 实例：查看模型列表、下载管理与当前内存加载情况。",
       "categories": [
         "panels",
         "commands"
@@ -52523,7 +52523,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/muratataturo/orca-bot-guard/0.5.3"
       },
-      "description": "Multi-layer confidential data (DLP) and personal information (PII) defense-in-depth for all current and future SiriusAgent bots (native Rust engine).",
+      "description": "为所有现有及未来的 SiriusAgent Bot 提供多层机密数据防泄漏（DLP）与个人敏感信息（PII）纵深防御（原生 Rust 引擎）。",
       "categories": [
         "panels",
         "commands"
@@ -52602,7 +52602,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/musherm/frontierroute/0.5.1"
       },
-      "description": "Choose a model for each coding task by comparing cost, benchmark scores and remaining quota. Pin models per project or use spare subscription quota before it resets.",
+      "description": "综合对比成本、基准测试评分与剩余配额为每次编程任务选择最佳模型；支持按项目固定模型，或在重置前充分利用富余订阅额度。",
       "categories": [
         "panels",
         "integrations"
@@ -53345,7 +53345,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/nalardeveloper/orca-usage-savings/0.2.0"
       },
-      "description": "Nilai pemakaian Claude Code, Codex, dan Antigravity dalam harga API, dibandingkan dengan harga langgananmu. Dihitung dari log lokal, tanpa jaringan.",
+      "description": "按 API 价格折算 Claude Code、Codex 与 Antigravity 的实际用量并与订阅费用对比，基于本地日志离线计算，不联网。",
       "categories": [
         "panels",
         "commands"
@@ -54359,7 +54359,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/ningzimu/orca-bot-hub/0.1.7"
       },
-      "description": "Browse bot chats and project sessions across paired machines. Triage replies in one inbox or monitor live status in the courtyard.",
+      "description": "跨已配对主机浏览 Bot 对话与项目会话，在统一收件箱处理待回复消息或在广场视图实时监控状态。",
       "categories": [
         "panels",
         "commands",
@@ -54986,7 +54986,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/ntnhan0605/orca-server-monitor/0.3.1"
       },
-      "description": "See your remote dev server in SiriusAgent's sidebar over SSH: port forwarding (which ports are forwarded, missing or dead), Docker containers and their health, top processes, CPU load, RAM, swap and disk. Read-only: nothing to install on the server. English and Vietnamese.",
+      "description": "通过 SSH 在 SiriusAgent 侧边栏查看远程开发服务器状态：端口转发详情（已转发/缺失/失效）、Docker 容器与健康状态、高占用进程、CPU 负载、内存、Swap 与磁盘；纯只读无需在服务端安装任何程序（支持英文与越南语）。",
       "categories": [
         "panels",
         "commands"
@@ -55748,7 +55748,7 @@
         "ref": "refs/tags/onecli/onecli-plugin/onecli/0.1.1",
         "path": "plugins/orca"
       },
-      "description": "Starts the agents SiriusAgent launches in a terminal on this computer through the OneCLI gateway, so agents use your apps and keys without holding the secrets. It changes the launch command to onecli run and nothing else.",
+      "description": "通过 OneCLI 网关启动 SiriusAgent 在本机终端中拉起的智能体，让智能体无需直接持有密钥即可使用你的应用与 API Key；仅将启动命令替换为 onecli run，无其他改动。",
       "categories": [
         "panels",
         "commands"
@@ -55801,7 +55801,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/openais666-sys/orca-kimi-api-balance/1.0.1"
       },
-      "description": "Kimi Open Platform API balance in the status bar and sidebar. Encrypted API key storage, automatic refresh, no external dependencies.",
+      "description": "在状态栏和侧边栏显示 Kimi 开放平台 API 余额，支持加密存储 API Key 与自动刷新，无外部依赖。",
       "categories": [
         "panels",
         "commands"
@@ -56571,7 +56571,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/p09s/ronin-tide-jump/0.1.0"
       },
-      "description": "Shows in the status bar how many agents need you, in every workspace, and takes you to them. Works with any theme.",
+      "description": "在状态栏显示各工作区当前等待你处理的智能体数量，并一键跳转至对应会话，兼容所有主题。",
       "categories": [
         "commands",
         "integrations"
@@ -56859,7 +56859,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/paper-blue/triage-inbox/1.2.0"
       },
-      "description": "Keyboard-first approval and review inbox for your local SiriusAgent instance: aggregates Bot Needs-you decisions, real-titled review threads, and collapsed running tasks via the local SiriusAgent CLI with live state verification and zero third-party telemetry.",
+      "description": "面向本地 SiriusAgent 实例的键盘优先审批与评审收件箱：通过本地 SiriusAgent CLI 聚合 Bot 待决策项、真实标题评审线程与折叠的运行中任务，支持实时状态核验，零第三方遥测。",
       "categories": [
         "panels",
         "commands",
@@ -57387,7 +57387,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/pedro-fagundes/orca-runtime/0.4.1"
       },
-      "description": "Inventário e execução por worktree com portas, Compose, bancos, túneis SSH e prazos independentes de acesso.",
+      "description": "按 worktree 统一盘点并运行项目环境，支持端口、Docker Compose、数据库、SSH 隧道及独立访问有效期管理。",
       "categories": [
         "panels"
       ],
@@ -58029,7 +58029,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/pigchilde/quota-guard/2.0.1"
       },
-      "description": "Monitor AI coding quotas across SiriusAgent providers, get rapid usage alerts, and safely auto-switch eligible host accounts before limits run out.",
+      "description": "监控各 SiriusAgent 服务商的 AI 编程配额，在用量快速消耗时发出预警，并在额度耗尽前安全自动切换可用主机账号。",
       "categories": [
         "panels",
         "commands",
@@ -58523,7 +58523,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/polymath-ai-labs/orca-plugin-meadow/0.1.3"
       },
-      "description": "",
+      "description": "Meadow 虚拟机工作区环境配方（包含标准与临时环境模板）。",
       "categories": [
         "vm-recipes"
       ],
@@ -58614,7 +58614,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/pople5201/orca-agent-team-hub/1.1.0"
       },
-      "description": "Organize SiriusAgent chats into an AI team. Start with a small core, bring in specialists as work is assigned, and send results back to the conversation that asked.",
+      "description": "将 SiriusAgent 对话组织为 AI 团队：从精干核心起步，按任务动态引入专家成员，并将结果回传至发起请求的对话。",
       "categories": [
         "panels",
         "commands",
@@ -58735,7 +58735,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/poususer/orca-chat-history/0.6.4"
       },
-      "description": "Never lose past SiriusAgent chats or scattered project history across bots. Browse every active and closed chat in one keyboard-first sidebar, reunite cross-bot project threads with multi-project tags, jump to waiting bots with n, and optionally name chats with your own tool-less AI.",
+      "description": "再也不丢失 SiriusAgent 历史对话或分散在各 Bot 中的项目记录：在键盘优先侧边栏浏览所有活跃与已关闭对话，用多项目标签聚合跨 Bot 线程，按 n 跳转到等待中的 Bot，并可选用无工具 AI 自动命名对话。",
       "categories": [
         "panels"
       ],
@@ -59213,7 +59213,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/qbosen/orca-workspace-explorer/0.5.17"
       },
-      "description": "Explore worktrees and bots, organize favorites in folders, and filter chats by source and status in customizable rows of tabs.",
+      "description": "浏览 worktree 与 Bot、用文件夹整理收藏项，并在可自定义的多行标签页中按来源与状态筛选对话。",
       "categories": [
         "panels"
       ],
@@ -59323,7 +59323,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/qq101251/quiet-hub/0.1.1"
       },
-      "description": "High-signal sidebar hub for SiriusAgent: shows only chats you actually started, filters bot-to-bot and automation noise, keeps pinned chats static and draggable, and surfaces pending Needs you cards. (Simplified Chinese UI)",
+      "description": "高信噪比 SiriusAgent 侧边栏中心：仅展示你主动发起的对话，过滤 Bot 间通信与自动化噪音，保持置顶对话固定且可拖拽排序，并突出显示“需要你处理”卡片（简体中文界面）。",
       "categories": [
         "panels",
         "commands",
@@ -59924,7 +59924,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/ranjeetre/orca-cc-voice-button/1.0.7"
       },
-      "description": "A button for Claude Code's /voice feature, in SiriusAgent's message box. Click it or hold Space and talk: your words appear while you speak, and nothing is sent until you press Enter. Windows only. Not made by Anthropic.",
+      "description": "在 SiriusAgent 消息框中提供 Claude Code /voice 语音按钮：点击或按住空格键说话即可实时转写文字，按回车键才会发送（仅限 Windows，非 Anthropic 官方出品）。",
       "categories": [
         "commands"
       ],
@@ -59964,7 +59964,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/ranjian0/orca-dlang-syntax/1.1.1"
       },
-      "description": "Syntax highlighting, comment toggling, and bracket matching for D (.d, .di, .dpp, .d++) files, using the TextMate grammar from Pure-D/code-d.",
+      "description": "使用 Pure-D/code-d 的 TextMate 语法为 D 语言（.d、.di、.dpp、.d++）文件提供语法高亮、注释切换与括号匹配。",
       "categories": [
         "languages"
       ],
@@ -61706,7 +61706,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/robosled/robosled-orca/0.1.0"
       },
-      "description": "Which agent, command and app uses this Mac's memory now, by project, and what waits for memory and why. Read-only, macOS only; works without Robosled, and with it shows the commands that run and wait.",
+      "description": "按项目查看当前是哪个智能体、命令或应用占用了 Mac 内存，以及哪些任务正在等待内存和原因；只读且仅限 macOS，无需 Robosled 即可使用（配合 Robosled 可展示运行与等待命令详情）。",
       "categories": [
         "panels"
       ],
@@ -62437,7 +62437,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/ruslan-volkov/orca-live-session-share/0.1.0"
       },
-      "description": "Share one terminal, read-only, with people who join from their browser through a link. You approve each guest.",
+      "description": "生成只读链接将单个终端实时分享给通过浏览器加入的访客，每位访客需经你审批后方可进入。",
       "categories": [
         "panels",
         "commands"
@@ -62524,7 +62524,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/rz0718/orca-ticker-watch/0.3.1"
       },
-      "description": "Live US, Hong Kong and Japanese stocks, gold and crypto in SiriusAgent's status bar and a sidebar panel. Needs the free ticker-watch command.",
+      "description": "在 SiriusAgent 状态栏和侧边栏实时关注美股、港股、日股、黄金与加密货币行情（需搭配免费的 ticker-watch 命令）。",
       "categories": [
         "panels",
         "commands"
@@ -62872,7 +62872,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/sagarpalsapure/knock-knock/0.5.0"
       },
-      "description": "Knock on a nearby laptop and start chatting, then let your Claude sessions hand tasks, diffs and context to your colleague's. One Slack-style inbox for people and channels, read ticks, reactions and replies, a shared task board, pause notifications, and a heads-up when you both edit the same file. Y",
+      "description": "敲击附近同事电脑即可开启聊天，并让双方的 Claude 会话无缝交接任务、Diff 与上下文；提供类似 Slack 的联系人与频道收件箱，支持已读回执、表情回应、引用回复、共享任务看板、静音免打扰及同文件编辑冲突提醒。",
       "categories": [
         "panels",
         "commands"
@@ -63602,7 +63602,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/sckim0430/reply-bookmarks/0.3.0"
       },
-      "description": "Bookmark single agent replies from chats on this computer and on your paired remote hosts, then search, annotate and export them. Saved as Markdown files on your computer. 원격 호스트 채팅의 답변도 북마크합니다.",
+      "description": "收藏本机及已配对远程主机对话中的单条智能体回复，支持搜索、批注并以 Markdown 文件形式导出保存至本机。",
       "categories": [
         "panels",
         "commands",
@@ -64894,7 +64894,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/serjd1t/orca-last-question/1.1.1"
       },
-      "description": "Jump to your latest message in the current SiriusAgent chat. Press Alt + Minus on Windows or Option + Minus on macOS. Supports the English and Russian interfaces.",
+      "description": "快速跳转到当前 SiriusAgent 对话中你发送的最后一条消息：Windows 按 Alt + 减号，macOS 按 Option + 减号（支持英文与俄文界面）。",
       "categories": [
         "commands",
         "keybindings"
@@ -66358,7 +66358,7 @@
         "url": "https://github.com/sjlee06/orca-git-graph.git",
         "ref": "v0.1.1"
       },
-      "description": "Browse Git history in SiriusAgent's sidebar, select a commit to see its changed files, and pin a project while you chat. Open files and working-tree diffs in SiriusAgent's own tabs.",
+      "description": "在 SiriusAgent 侧边栏浏览 Git 提交历史，选中提交即可查看变更文件，对话期间可固定项目，并在 SiriusAgent 原生标签页中打开文件与工作区 Diff。",
       "categories": [
         "panels"
       ],
@@ -66394,7 +66394,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/skillguild-ai/codespaces-for-orca/0.1.2"
       },
-      "description": "Your SiriusAgent bot makes a GitHub Codespace and gives the work to agents there. A panel shows what is on, until when, and about what it costs. Your bot asks before it makes, resizes or deletes one.",
+      "description": "由 SiriusAgent Bot 创建 GitHub Codespace 并将工作交由其中的智能体执行；面板可实时查看运行状态、持续时间与预估费用，创建、调整规格或删除前均会先请求确认。",
       "categories": [
         "panels",
         "commands"
@@ -66583,7 +66583,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/slazerslaze/orca-reset-guard/0.3.0"
       },
-      "description": "Track saved usage resets in SiriusAgent. Schedule automatic Codex redemptions, get reminders for Claude and Fable, and add Antigravity resets manually.",
+      "description": "追踪 SiriusAgent 中保存的用量重置计划：支持设置 Codex 自动兑换、接收 Claude 与 Fable 重置提醒，以及手动添加 Antigravity 重置记录。",
       "categories": [
         "panels",
         "commands"
@@ -66814,7 +66814,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/sljdxde/orca-dsh-context/0.1.0"
       },
-      "description": "SiriusAgent adaptation of DSH Context: session, token, prompt and tool-call insight across local agent sessions.",
+      "description": "SiriusAgent 适配版 DSH Context：跨本地智能体会话提供会话、Token、提示词与工具调用深度洞察。",
       "categories": [
         "panels",
         "commands",
@@ -67211,7 +67211,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/solhao/orca-agent-topology/0.5.2"
       },
-      "description": "Inspect project and no-project chats in a live topology or global execution view, with independent subagent timelines and turn metrics.",
+      "description": "以实时拓扑图或全局执行视图检视项目与非项目对话，附带独立子智能体时间线与轮次指标。",
       "categories": [
         "panels",
         "integrations"
@@ -67933,7 +67933,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/speaksoftly/anest/0.2.0"
       },
-      "description": "Change the model, keep the memory: agents of every vendor share one memory and work on your goal together.",
+      "description": "切换模型但保留记忆：不同厂商的智能体共享同一份记忆，协同完成你的目标。",
       "categories": [
         "panels",
         "commands",
@@ -68839,7 +68839,7 @@
         "url": "https://github.com/SuperEgoKoishi/orca-unified-usage.git",
         "ref": "v0.4.10"
       },
-      "description": "Local quota, token and Cursor activity dashboard",
+      "description": "本地配额、Token 用量与 Cursor 活动统一监控仪表盘。",
       "categories": [
         "panels",
         "commands"
@@ -69088,7 +69088,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/svg153/orca-plugin-nan-usage/0.11.0"
       },
-      "description": "Unofficial community plugin: créditos y consumo de NaN Builders en la barra de estado de SiriusAgent, con panel de inteligencia de modelos, alertas y subagentes por casuística. Not affiliated with or endorsed by NaN Builders / Helmcode.",
+      "description": "非官方社区插件：在 SiriusAgent 状态栏展示 NaN Builders 额度与消耗，附带模型智能分析面板、告警及分场景子智能体（与 NaN Builders / Helmcode 无官方关联或背书）。",
       "categories": [
         "panels",
         "commands",
@@ -70911,7 +70911,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/thorstenlenzen/orca-agent-graph/0.10.2"
       },
-      "description": "Live graph of your agents, their tool calls and the files they read or change. Inspired by the Agent Graph in GitKraken Kepler; tested on Linux and Windows with Claude Code and GitHub Copilot CLI.",
+      "description": "实时展示智能体、工具调用及其读写文件关系图；灵感源自 GitKraken Kepler，已在 Linux 和 Windows 上通过 Claude Code 与 GitHub Copilot CLI 测试。",
       "categories": [
         "panels",
         "commands",
@@ -71525,7 +71525,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/tianming-liu/orca-task-hub/0.3.0"
       },
-      "description": "Co-manage cross-bot sessions in one TUI sidebar: switch workspaces seamlessly, answer decisions and reply inline.",
+      "description": "在一个 TUI 侧边栏中协同管理跨 Bot 会话：流畅切换工作区、处理待决策项并内联回复消息。",
       "categories": [
         "panels",
         "integrations"
@@ -71767,7 +71767,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/timofeevx/python-test-explorer/0.14.5"
       },
-      "description": "Discover and run local pytest tests.",
+      "description": "自动发现并运行本地 pytest 测试。",
       "categories": [
         "panels"
       ],
@@ -73763,7 +73763,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/vishwakulkarni/tidyagents/0.4.0"
       },
-      "description": "Scores the agent instruction files (AGENTS.md, CLAUDE.md, .cursorrules, SKILL.md) of the focused workspace, and warns when an agent's changes leave them stale.",
+      "description": "为当前聚焦工作区的智能体指令文件（AGENTS.md、CLAUDE.md、.cursorrules、SKILL.md）评分，并在智能体修改导致指令过时时发出警告。",
       "categories": [
         "commands",
         "integrations"
@@ -73813,7 +73813,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/visox-tech/orinque/1.0.1"
       },
-      "description": "Renombra, fija y ordena a mano las sesiones de tus agentes. Rename, pin and sort your agent sessions by hand.",
+      "description": "支持手动重命名、置顶与排序你的智能体会话。",
       "categories": [
         "panels"
       ],
@@ -73890,7 +73890,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/vmihda/orca-gigaam-keeper/1.0.0"
       },
-      "description": "Runs GigaAM-Dev, a Russian and English speech model for developers, as SiriusAgent's on-device dictation model. Checks it at every start and puts it back if it is missing.",
+      "description": "将面向开发者的俄英双语语音模型 GigaAM-Dev 作为 SiriusAgent 本机听写模型运行，每次启动自动检测并在缺失时自动恢复。",
       "categories": [
         "commands"
       ],
@@ -74324,7 +74324,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/w00kyz/orca-chamada/0.5.0"
       },
-      "description": "Talk to Claude out loud: a status bar button that calls one global Claude conversation, the same in every workspace, with Claude Code's own /voice call. Interface in Brazilian Portuguese.",
+      "description": "语音直连 Claude：在状态栏提供一键按钮，跨所有工作区通过 Claude Code 原生 /voice 通话接入同一个全局 Claude 对话（界面为巴西葡萄牙语）。",
       "categories": [
         "commands",
         "keybindings"
@@ -74649,7 +74649,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/wangsiyuan0215/orca-qoder-cn-usage/1.0.3"
       },
-      "description": "Unofficial community plugin. Qoder CN Enterprise credits quota in the SiriusAgent status bar: used and remaining percent, enterprise quota on hover, click-to-refresh with loading state, and click-to-authorize enterprise CLI login. Qoder CN IDE does not need to stay open.",
+      "description": "非官方社区插件：在 SiriusAgent 状态栏显示 Qoder CN 企业版额度（已用与剩余百分比、悬停查看企业配额、点击刷新含加载态及点击授权企业 CLI 登录），无需保持 Qoder CN IDE 开启。",
       "categories": [
         "commands"
       ],
@@ -74697,7 +74697,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/wangsiyuan0215/orca-trae-usage/1.2.2"
       },
-      "description": "Unofficial community plugin. Trae CN enterprise seat quota and billing-cycle model spend in the SiriusAgent status bar and sidebar, plus terminal title sync from Trae CLI sessions. Trae CN does not need to stay open.",
+      "description": "非官方社区插件：在 SiriusAgent 状态栏和侧边栏显示 Trae CN 企业席位配额与账单周期模型消费，支持同步 Trae CLI 会话终端标题，无需保持 Trae CN 开启。",
       "categories": [
         "panels",
         "commands",
@@ -75316,7 +75316,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/wellyxy/build-in-public/0.1.1"
       },
-      "description": "Finish something big, and a draft post for X is waiting, with a short video when there are screenshots to show. Your own Claude Code writes it from your finished tasks and releases. Nothing is posted until you press Post on X yourself.",
+      "description": "完成重要功能后，由你的 Claude Code 根据已完成任务与版本发布自动草拟一条 X 动态（有截图时附带短视频），直到你亲自点击“发布到 X”才会发出。",
       "categories": [
         "panels",
         "integrations"
@@ -75356,7 +75356,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/wellyxy/leaderboard-for-orca/0.1.1"
       },
-      "description": "See who gets the most pull requests merged and 👍 votes in stablyai/SiriusAgent, over 7 days and today, and where you stand. Unofficial. Only reads public GitHub data.",
+      "description": "非官方插件：查看近 7 天及今日在 stablyai/SiriusAgent 中合入 PR 与获得 👍 点赞数最多的贡献者榜单及个人排名，仅读取公开 GitHub 数据。",
       "categories": [
         "panels"
       ],
@@ -75402,7 +75402,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/wellyxy/task-cards/0.15.1"
       },
-      "description": "See what your SiriusAgent bots are doing, what is waiting, and what needs your answer. Open a card, look at the pictures or video, and answer on the card.",
+      "description": "查看 SiriusAgent Bot 正在执行什么、有哪些等待处理以及需要你回复的事项；打开卡片即可查看图片或视频并直接在卡片上回复。",
       "categories": [
         "panels",
         "commands",
@@ -76024,7 +76024,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/wirexbytes/kilo-sessions/1.0.0"
       },
-      "description": "Browse, search, preview and resume your Kilo Code CLI sessions from SiriusAgent's sidebar. Full-text search over whole conversations, and one click to pick a session up again in its own worktree. Reads Kilo's database read-only.",
+      "description": "在 SiriusAgent 侧边栏浏览、全文检索、预览并恢复 Kilo Code CLI 会话，支持一键在独立 worktree 中续接会话（以只读方式访问 Kilo 数据库）。",
       "categories": [
         "panels"
       ],
@@ -77084,7 +77084,7 @@
         "ref": "refs/tags/wsiscool/onsite-ssh-tunnel/onsite-ssh-tunnel/0.1.8",
         "path": "orca-plugin"
       },
-      "description": "Field laptop client for onsite bidirectional SSH/SFTP/MySQL tunneling through a relay server.",
+      "description": "现场笔记本客户端：通过中继服务器建立双向 SSH/SFTP/MySQL 现场隧道。",
       "categories": [
         "panels",
         "commands"
@@ -77891,7 +77891,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/wynnhao/orca-agent-avatars/1.2.0"
       },
-      "description": "Avatar Studio & Export Gallery for SiriusAgent: 15 seamless-loop 512×512 AI agent avatars, 8 curated color themes with live recoloring, read-only local Bot matching with distinct-color recommendations, 24/32/64px size preview, bilingual EN/ZH UI, and official PNG/APNG export via saveAs.",
+      "description": "SiriusAgent 智能体头像工坊与导出画廊：内置 15 款 512×512 无缝循环 AI 头像、8 套精选配色主题并支持实时换色、只读匹配本地 Bot 推荐高区分度配色、24/32/64px 尺寸预览、中英双语界面及 PNG/APNG 官方导出。",
       "categories": [
         "panels",
         "commands"
@@ -78579,7 +78579,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/xingyuli/orca-dirty-repos/0.2.0"
       },
-      "description": "Sidebar panel showing uncommitted changes across all your repos and worktrees.",
+      "description": "侧边栏面板：集中展示所有仓库与 worktree 中尚未提交的变更。",
       "categories": [
         "panels"
       ],
@@ -78970,7 +78970,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/y0ungsavage/orca-sideholdem/1.1.1"
       },
-      "description": "Zero-token solo Texas Hold'em in SiriusAgent's sidebar while waiting for AI agents — with a 4-color Dynamic Island agent status capsule, adaptive Shark AI, and offline auto-save.",
+      "description": "等待 AI 智能体时在 SiriusAgent 侧边栏畅玩零 Token 消耗的单人德州扑克，配备四色灵动岛智能体状态胶囊、自适应 Shark AI 与离线自动存档。",
       "categories": [
         "games",
         "panels"
@@ -79065,7 +79065,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/yangchenglin1023-lab/orca-claude-switch/0.4.0"
       },
-      "description": "Unofficial third-party tool for Claude Code; not affiliated with or endorsed by Anthropic. Switch Claude Code's model configuration (Base URL, model, API key) on this computer and many SSH servers from SiriusAgent's sidebar: templates, parallel switching, a preview of what changes, automatic backup and rol",
+      "description": "非官方 Claude Code 第三方工具（与 Anthropic 无关）：在 SiriusAgent 侧边栏一键切换本机及多台 SSH 服务器上的 Claude Code 模型配置（Base URL、模型、API Key），支持模板、并发切换、变更预览、自动备份与回滚。",
       "categories": [
         "panels",
         "commands",
@@ -79659,7 +79659,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/yinbo-liao/orca-agent-cordination/0.2.1"
       },
-      "description": "Supervises coordinator/developer chats with task queues, evidence review, heartbeats, automatic correction cycles, agent-state monitoring and SiriusAgent wake-ups.",
+      "description": "通过任务队列、证据审核、心跳检测、自动纠偏周期、智能体状态监控与 SiriusAgent 唤醒机制监管协调者/开发者对话。",
       "categories": [
         "panels",
         "commands",
@@ -80127,7 +80127,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/yohangwak/orca-clip-notes/1.0.0"
       },
-      "description": "Chat clipper & Markdown scrapbook for SiriusAgent. Drag-copy any snippet from SiriusAgent Chat or the web (tables, partial rows, headings, inline code, code blocks, lists, math, TSV) into clean GFM Markdown—with 1-click table MD/CSV copy, section copy, tags, and a companion Markdown editor. 100% local, sandboxed-",
+      "description": "SiriusAgent 对话剪贴板与 Markdown 摘录本：拖选复制 SiriusAgent 对话或网页中的表格、行片段、标题、行内代码、代码块、列表、公式与 TSV 并转为整洁 GFM Markdown，支持一键复制表格 MD/CSV、分段复制、标签管理与配套编辑器（100% 本地沙盒运行）。",
       "categories": [
         "panels"
       ],
@@ -80504,7 +80504,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/yongnianliu/orca-instance-hub/1.0.0"
       },
-      "description": "Manage multiple soft-isolated headless SiriusAgent sub-instances with scannable mobile pairing QR codes, one-way main SiriusAgent linking, shared projects, and lifecycle tied to the main SiriusAgent app.",
+      "description": "管理多个软隔离的无头 SiriusAgent 子实例，支持扫码移动端配对、与主 SiriusAgent 单向关联、共享项目及随主应用同步的生命周期。",
       "categories": [
         "panels",
         "commands"
@@ -80712,7 +80712,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/youkyi/orca-diff-viewer/0.1.0"
       },
-      "description": "Read diffs in a full tab: .diff and .patch files, Git changes, commits, ref comparisons, pairs of files and GitHub pull requests. Filterable file tree, search across the diff, unified or side by side.",
+      "description": "在独立全屏标签页中阅读 Diff：支持 .diff/.patch 文件、Git 变更、提交记录、分支/Ref 对比、双文件对比及 GitHub PR；提供可筛选文件树、全局 Diff 搜索与统一/并排视图切换。",
       "categories": [
         "commands",
         "keybindings"
@@ -81270,7 +81270,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/zdraveski/igm-api-studio/2.0.2"
       },
-      "description": "Git-native, zero-dependency API workbench for SiriusAgent with visual .http and .graphql editors. Includes gRPC & MCP studios, recording proxy, OpenAPI sync, CI export, and Agent handoff.",
+      "description": "面向 SiriusAgent 的 Git 原生零依赖 API 工作台，提供可视化 .http 与 .graphql 编辑器，内置 gRPC 与 MCP 调试工作室、录制代理、OpenAPI 同步、CI 导出及智能体交接功能。",
       "categories": [
         "panels",
         "commands",
@@ -81613,7 +81613,7 @@
         "url": "https://github.com/stablyai/orca-community-mirror.git",
         "ref": "refs/tags/zelgoog93-dev/localllm-dp/0.3.1"
       },
-      "description": "Local LLM On-Demand Proxy & GPU Control Panel. Bundled one-click gatekeeper targets Windows + NVIDIA GPU + llama.cpp; the SiriusAgent panel works cross-platform over loopback/forwarded :1235.",
+      "description": "本地 LLM 按需代理与 GPU 控制面板：内置一键守护程序支持 Windows + NVIDIA GPU + llama.cpp，SiriusAgent 控制面板则可通过回环或端口转发（:1235）跨平台运行。",
       "categories": [
         "panels",
         "commands"
